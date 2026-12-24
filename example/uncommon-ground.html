@@ -56,6 +56,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .open { padding-block: clamp(2.5rem, 8vw, 5.5rem) 2.5rem; }
 .event { color: var(--gold); font-weight: 600; }
 h1 { font-size: clamp(2.5rem, 7.5vw, 4.75rem); font-weight: 400; line-height: 1.05; letter-spacing: -.02em; margin-top: .4rem; }
+h1.long { font-size: clamp(2.2rem, 5vw, 3.4rem); }
 :lang(zh) h1, h1 :lang(zh) { letter-spacing: 0; line-height: 1.2; }
 .open .stand { font: 1.25rem/1.6 var(--serif); max-width: 40rem; margin-top: 1.4rem; }
 .sum { margin-top: 1.8rem; font: 1.35rem/1.45 var(--serif); color: var(--ink); }
@@ -69,7 +70,7 @@ h1 { font-size: clamp(2.5rem, 7.5vw, 4.75rem); font-weight: 400; line-height: 1.
 .hits a { display: block; padding: .7rem .2rem; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
 .hits a:hover { background: var(--wash); }
 
-.open .wrap { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2.5rem 4rem; align-items: end; }
+.open .wrap { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2.5rem 4rem; align-items: start; }
 .map ol { margin-top: .8rem; border-top: 1px solid var(--line); }
 .map li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0 .6rem; align-items: baseline; border-bottom: 1px solid var(--line); padding-block: .6rem .5rem; }
 .map .n { color: var(--c); font: 1.2rem var(--serif); }

@@ -23,6 +23,7 @@ test("the example is complete and says so", () => {
   const { e, open, html } = after_();
   assert.equal(open, ""); assert.deepEqual(e.count.left, []); assert.equal(e.asked.length, 12);
   assert.match(html, /This page has 12 questions, and 12 have a reply/); assert.match(html, /Nobody is left behind\./); assert.doesNotMatch(html, /class="draft"/);
+  assert.doesNotMatch(after_(({ reply }) => { reply("q003").gloss = "In other words"; }).html, /In other words/, "nobody has their own language explained to them");
 });
 
 test("a missing or blank reply is counted and named, and the page is a draft", () => {
@@ -37,6 +38,7 @@ test("a question that is taken back leaves every part of the page", () => {
   assert.equal(open, ""); assert.equal(e.asked.length, 11); assert.doesNotMatch(html, /Rosa|ES-006|parada/);
   assert.match(after_(({ q }) => { q("q006").status = "Withdrawn"; }).open, /not on the list or taken back: q006/);
   assert.match(after_(({ reply }) => { reply("q005").reply += " Somebody asked: Is it my neighbour who complained about the buses last year?"; }).open, /still on the page: q013/);
+  assert.equal(after_(({ q }) => { q("q013").text = q("q012").text; }).open, "", "taken back and asked again in the same words");
 });
 
 test("nobody has two places, two replies or somebody else's number", () => {
@@ -86,7 +88,7 @@ test("other things that keep it a draft", () => {
   assert.match(after_(({ reply }) => { delete reply("q009").gloss; }).open, /not given in en-GB: q009/);
   assert.match(after_(({ reply }) => { reply("q001").reply = "Thank you for asking, Ada. What a good question."; reply("q003").reply = "Thank you for asking, Tom. What a good question."; }).open, /same reply under different names: q001 = q003/);
   assert.match(after_(({ takes }) => { takes.takes.pop(); }).open, /A beat without an answer: b4/);
-  assert.match(after_(({ reply }) => { reply("q001").reply += " And so — on."; }).open, /rules out: —/);
+  assert.match(after_(({ reply }) => { reply("q001").reply += " And so — on."; }).open, /“—”, which .* rules out: q001/);
   const files = Object.fromEntries(Object.keys(load(EXAMPLE)).map((k) => [k, null])), e = edition(files); assert.match(findings(files, e, page(e, findings(files, e))).open[0], /Not there yet: questions\.json/);
 });
 

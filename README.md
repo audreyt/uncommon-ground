@@ -63,7 +63,7 @@ It does not promise that a reply is right, that anybody agrees with it or that n
 - `arc.json`: `{ beats: [{ beat_id, order, cluster_id, phase, title, ache, the_turn, member_qids, voices_to_name, bridge_to_next }], bridges: [{ tension, a: [qid], b: [qid], says, resolved_in, note, vote: { asked, on, a: { yes, all }, b: { yes, all } } }] }`. A `vote` is added only after you have asked people on both sides.
 - `takes.json`: `{ takes: [{ beat_id, take, citations: [{ label, url, quote, lang }] }] }`. `ug.mjs sources` looks up each `quote` at its `url` and notes the day.
 - `loopbacks.json`: `{ loopbacks: [{ qid, beat_id, role, reply, gloss }] }`. `gloss` says in the language of the page what was asked in another. Add `reply_ja` and the like to answer people in their own language; it is shown first.
-- `meta.json`: `title`, `event`, `standfirst`, `close_line`, `made`, `date`, `contact`, `names`, `changes: [{ date, what }]`, `avoid: [words you do not want to see]`, `phases: { "Phase": { label_zh } }`. In these texts `{asked}`, `{beats}` and `{languages}` are filled in from the count.
+- `meta.json`: `title`, `event`, `standfirst`, `close_line`, `made`, `date`, `contact`, `names`, `changes: [{ date, what }]`, `avoid: [what you do not want to see in the first language, such as "—"]`, `phases: { "Phase": { label_zh } }`. In these texts `{asked}`, `{beats}` and `{languages}` are filled in from the count.
 
 The page speaks the languages in `"languages": ["en-GB", "zh-TW"]`. The first one uses the plain fields, every other one the same fields with an ending: `title_zh`, `reply_zh`. The words of the page itself are in `lib/labels.mjs`, and `meta.json` can bring `"labels": { "fr": { … } }`.
 
