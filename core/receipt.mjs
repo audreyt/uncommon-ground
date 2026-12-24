@@ -5,9 +5,12 @@ import core from "./gen/kernel.mjs";
 const list = (xs) => xs.reduceRight((tail, head) => ({ $: "Con", head, tail }), { $: "Nil" });
 const array = (l) => { const xs = []; for (; l.$ === "Con"; l = l.tail) xs.push(l.head); return [...new Set(xs)]; };
 
+/** What is left of a text without spaces and signs that nobody can see. */
+export const seen = (text) => text.replace(/[\p{C}\p{Z}\s]/gu, "");
+
 /** `asked` are the ids of all questions, `placed` the ids as they stand in the talk, `replies` are { to, words }. */
 export function reckon({ asked, placed, replies }) {
-  const a = list(asked), p = list(placed), r = list(replies.map(({ to, words }) => ({ $: "Reply", to, words: words.trim() }))), to = core.addressed(r);
+  const a = list(asked), p = list(placed), r = list(replies.map(({ to, words }) => ({ $: "Reply", to, words: seen(words) }))), to = core.addressed(r);
   return {
     closed: core.closed(a, p, r),
     left: array(core.left_behind(a, r)), unplaced: array(core.missing(a, p)),
@@ -17,7 +20,7 @@ export function reckon({ asked, placed, replies }) {
 }
 
 /** All that is open, in one line, so that two counts can be compared. */
-export const open = (r) => [r.left, r.unplaced, r.strangers, r.sameName, r.twicePlaced, r.twiceReplied].map((ids) => ids.join(" ")).join("/");
+export const open = (r) => [r.left, r.unplaced, r.strangers, r.astray, r.sameName, r.twicePlaced, r.twiceReplied].map((ids) => ids.join(" ")).join("/");
 
 /** Crystalliser, Bridge, Keeper or Chorus. */
 export const role = (id, { leads, shores, alone }) => core.role(id, list(leads), list(shores), list(alone)).$;

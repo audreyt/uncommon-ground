@@ -24,7 +24,7 @@
         "q006"
       ],
       "bridge_to_next": "But the road they ride home on passes somebody’s bedroom.",
-      "bridge_to_next_zh": "只是，他們回家的路會經過別人的臥室。"
+      "bridge_to_next_zh": "不過，載他們回家的公車會經過別人的臥室窗外。"
     },
     {
       "beat_id": "b2",
@@ -34,9 +34,9 @@
       "title": "A quiet street",
       "title_zh": "安靜的街",
       "ache": "People on the main road want to sleep, and they have heard promises before.",
-      "ache_zh": "住在幹道旁的人想好好睡覺，而且他們聽過太多承諾。",
+      "ache_zh": "住在幹道旁的人想好好睡覺，類似的承諾他們以前也聽過。",
       "the_turn": "Quiet can be measured, so we will measure it.",
-      "the_turn_zh": "安不安靜可以量，所以我們會量。",
+      "the_turn_zh": "安不安靜量得出來，所以我們會實際去量。",
       "member_qids": [
         "q003",
         "q005"
@@ -55,9 +55,9 @@
       "title": "Who carries it",
       "title_zh": "誰來承擔",
       "ache": "Somebody pays for every late bus, in money or in sleep.",
-      "ache_zh": "每一班晚開的車都有人付出代價，不是錢，就是睡眠。",
+      "ache_zh": "夜間公車每開一班，就有人付出代價，不是錢，就是睡眠。",
       "the_turn": "So the price and the hours are on the table before anybody votes.",
-      "the_turn_zh": "所以表決之前，價錢和工時都要攤開來看。",
+      "the_turn_zh": "所以表決之前，成本和工時都要攤開來看。",
       "member_qids": [
         "q007",
         "q008"
@@ -67,7 +67,7 @@
         "q007"
       ],
       "bridge_to_next": "That is much to ask for good, and less to ask for three months.",
-      "bridge_to_next_zh": "要人永遠接受太多，先試三個月就容易一些。"
+      "bridge_to_next_zh": "要大家一直這樣做，負擔不小；先試三個月，就容易接受得多。"
     },
     {
       "beat_id": "b4",
@@ -79,7 +79,7 @@
       "ache": "Nobody wants to be stuck with a mistake.",
       "ache_zh": "沒有人想被一個錯誤綁住。",
       "the_turn": "The day of the decision is set before the first bus leaves.",
-      "the_turn_zh": "第一班車開出之前，就定好做決定的日子。",
+      "the_turn_zh": "第一班車開出之前，就先訂好哪一天做決定。",
       "member_qids": [
         "q009",
         "q010",
@@ -107,9 +107,10 @@
         "q005"
       ],
       "says": "Let electric buses run until two on the main road, and keep the side streets free of them.",
-      "says_zh": "電動公車可以在幹道上開到凌晨兩點，但不進巷弄。",
+      "says_zh": "讓電動公車在幹道上開到凌晨兩點，不進巷弄。",
       "vote": {
         "asked": "Let electric buses run until two on the main road, and keep the side streets free of them.",
+        "asked_zh": "讓電動公車在幹道上開到凌晨兩點，不進巷弄。",
         "on": "2027-03-18",
         "a": {
           "yes": 7,
@@ -132,7 +133,7 @@
         "q007"
       ],
       "says": "No driver works more than two nights in a row, and nights are paid better.",
-      "says_zh": "司機不連續上超過兩個夜班，夜班的薪資也要更高。",
+      "says_zh": "司機最多連續上兩個夜班，夜班薪資也要提高。",
       "note": "The drivers have not been asked yet.",
       "note_zh": "還沒有問過司機。"
     }

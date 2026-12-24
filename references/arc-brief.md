@@ -45,7 +45,7 @@ The `representative_qid` of the cluster is the question on which the beat is bui
 
 Find the people first and the tension after them. For each side name the questions whose askers want that side, and read them again: would the asker nod? If you find nobody for one side, there is no bridge, however well it sounds. A dilemma that one person describes is not two sides.
 
-`vote` stays out. It is added when people on both sides were asked about `says`: `{ "asked": "the very sentence", "on": "2027-03-18", "a": { "yes": 7, "all": 9 }, "b": { "yes": 5, "all": 6 } }`. Everybody who answered counts in `all`, also those who could not decide.
+`vote` stays out. It is added when people on both sides were asked about `says`: `{ "asked": "the very sentence", "on": "2027-03-18", "a": { "yes": 7, "all": 9 }, "b": { "yes": 5, "all": 6 } }`. Everybody who answered counts in `all`, also those who could not decide. If the page speaks a second language, add the sentence as people read it there: `asked_zh`.
 
 ## Who reads it
 

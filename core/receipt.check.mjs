@@ -12,8 +12,8 @@ const without = (xs, ys) => [...new Set(xs.filter((x) => !ys.includes(x)))].sort
 for (let i = 0; i < 400; i++) {
   const names = ["q001", "q002", "q003", "q010", "q011", "問一"], whole = dice(3) === 0;
   const all = whole ? names : some(dice(6), names), placed = whole && dice(2) ? [...names].reverse() : some(dice(7), names);
-  const replies = (whole && dice(2) ? names : some(dice(7), names)).map((to) => ({ to, words: ["Dear you", "Dear you", " \n ", ""][whole ? dice(3) : dice(4)] }));
-  const to = replies.map((r) => r.to), got = replies.filter((r) => r.words.trim()).map((r) => r.to), r = reckon({ asked: all, placed, replies });
+  const replies = (whole && dice(2) ? names : some(dice(7), names)).map((to) => ({ to, words: ["Dear you", "Dear you", " \n\u200b", ""][whole ? dice(3) : dice(4)] }));
+  const to = replies.map((r) => r.to), got = replies.filter((r) => r.words.replace(/[\s\u200b]/g, "")).map((r) => r.to), r = reckon({ asked: all, placed, replies });
   const want = { left: without(all, got), unplaced: without(all, placed), strangers: without(placed, all), astray: without(to, all), sameName: repeated(all), twicePlaced: repeated(placed), twiceReplied: repeated(to) };
   for (const k of Object.keys(want)) is(`${k} ${i}`, [...r[k]].sort(), want[k]);
   is(`closed ${i}`, r.closed, Object.values(want).every((x) => !x.length));

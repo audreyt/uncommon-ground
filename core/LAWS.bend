@@ -5,6 +5,7 @@
 # * That a reply is good, kind or true, or that it speaks of the question under which it stands.
 # * That anybody has read a reply, or agrees with it.
 # * That people who answered a vote speak for the others on their shore.
+# * That a page is genuine. Whoever forges a page can forge its counting as well. The count finds mistakes.
 
 import Base
 import ./receipt.bend as R

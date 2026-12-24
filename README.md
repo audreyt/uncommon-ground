@@ -52,7 +52,7 @@ The rules that must not slip are written in [Bend](https://bend-lang.com) and pr
 - A bridge has different people on both sides. It is called uncommon ground only when at least five people on *each* side were asked about that very sentence and at least three in five agree. Nobody can agree without having answered, and no crowd on one side makes up for the other. Change the sentence, and nobody has agreed yet.
 - An answer without a source says so.
 
-It does not promise that a reply is right, that anybody agrees with it or that nobody is missing from the list. The page says that too. Those are for people to judge: `check` prints what to look at.
+It does not promise that a reply is right, that anybody agrees with it or that nobody is missing from the list. The page says that too. Nor can it stop a forger: whoever changes the page on purpose can change its counting as well. The count finds mistakes. If you doubt a page, ask for its files and build it yourself. Those are for people to judge: `check` prints what to look at.
 
 ## Before you publish
 
@@ -78,7 +78,7 @@ All files, with everything that they can hold:
 
 - `questions.json`: `{ questions: [{ qid, code, lang, text, name, upvotes, status }] }`. `Withdrawn` and `Held` stay in the file and out of the page.
 - `clusters.json`: `{ clusters: [{ id, title, representative_qid, member_qids }], notable_singletons: [{ qid, why }] }`.
-- `arc.json`: `{ beats: [{ beat_id, order, cluster_id, phase, title, ache, the_turn, member_qids, voices_to_name, bridge_to_next }], bridges: [{ tension, a: [qid], b: [qid], says, resolved_in, note, vote: { asked, on, a: { yes, all }, b: { yes, all } } }] }`. A `vote` is added only after you have asked people on both sides.
+- `arc.json`: `{ beats: [{ beat_id, order, cluster_id, phase, title, ache, the_turn, member_qids, voices_to_name, bridge_to_next }], bridges: [{ tension, a: [qid], b: [qid], says, resolved_in, note, vote: { asked, on, a: { yes, all }, b: { yes, all } } }] }`. A `vote` is added only after you have asked people on both sides. On a page in two languages it also carries `asked_zh`, the sentence as it was put to people in the second one.
 - `takes.json`: `{ takes: [{ beat_id, take, citations: [{ label, url, quote, lang }] }] }`. `ug.mjs sources` looks up each `quote` at its `url` and notes the day.
 - `loopbacks.json`: `{ loopbacks: [{ qid, beat_id, role, reply, gloss }] }`. `gloss` says in the language of the page what was asked in another. Add `reply_ja` and the like to answer people in their own language; it is shown first.
 - `meta.json`: `title`, `event`, `standfirst`, `close_line`, `made`, `date`, `contact`, `names`, `changes: [{ date, what }]`, `avoid: [what you do not want to see in the first language, such as "—"]`, `phases: { "Phase": { label_zh } }`. In these texts `{asked}`, `{beats}` and `{languages}` are filled in from the count.

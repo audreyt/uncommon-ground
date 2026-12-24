@@ -27,7 +27,7 @@ test("the example is complete and says so", () => {
 });
 
 test("a missing or blank reply is counted and named, and the page is a draft", () => {
-  for (const change of [({ loopbacks }) => { loopbacks.loopbacks = loopbacks.loopbacks.filter((r) => r.qid !== "q006"); }, ({ reply }) => { reply("q006").reply = " \n"; }]) {
+  for (const change of [({ loopbacks }) => { loopbacks.loopbacks = loopbacks.loopbacks.filter((r) => r.qid !== "q006"); }, ({ reply }) => { reply("q006").reply = " \n\u200b"; }]) {
     const { open, html } = after_(change);
     assert.match(open, /No reply: q006/); assert.match(html, /1 left behind: Rosa ES-006/); assert.doesNotMatch(html, /Nobody is left behind/); assert.match(html, /class="draft"/);
   }
@@ -37,7 +37,7 @@ test("a question that is taken back leaves every part of the page", () => {
   const { open, html, e } = after_(({ q, beat }) => { q("q006").status = "Withdrawn"; beat("b1").member_qids = beat("b1").member_qids.filter((x) => x !== "q006"); beat("b1").voices_to_name = ["q002"]; });
   assert.equal(open, ""); assert.equal(e.asked.length, 11); assert.doesNotMatch(html, /Rosa|ES-006|parada/);
   assert.match(after_(({ q }) => { q("q006").status = "Withdrawn"; }).open, /not on the list or taken back: q006/);
-  assert.match(after_(({ reply }) => { reply("q005").reply += " Somebody asked: Is it my neighbour who complained about the buses last year?"; }).open, /still on the page: q013/);
+  assert.match(after_(({ reply }) => { reply("q005").reply += " Somebody asked: is it my  neighbour who complained about the buses last year?"; }).open, /still on the page: q013/);
   assert.equal(after_(({ q }) => { q("q013").text = q("q012").text; }).open, "", "taken back and asked again in the same words");
 });
 
@@ -56,7 +56,8 @@ test("the role follows from the talk", () => {
 test("it is uncommon ground only when both sides agree on this very sentence", () => {
   assert.match(after_(({ arc }) => { arc.bridges[0].vote.a = { yes: 900, all: 9 }; }).open, /More people agree than have answered/);
   const verdict = (change) => after_(({ arc }) => change(arc.bridges[0])).html.match(/<article class="bridge (\w+)">/)[1];
-  assert.equal(verdict(() => {}), "Uncommon"); assert.equal(verdict((b) => { b.says += " For now."; }), "Offered"); assert.equal(verdict((b) => { b.vote.a = { yes: 900, all: 900 }; b.vote.b = { yes: 4, all: 4 }; }), "Offered"); assert.equal(verdict((b) => { b.vote.b = { yes: 2, all: 7 }; }), "Fell"); assert.equal(verdict((b) => { b.vote.a = { yes: 900, all: 9 }; }), "Fell");
+  assert.equal(verdict(() => {}), "Uncommon"); assert.equal(verdict((b) => { b.says += " For now."; }), "Offered"); assert.equal(verdict((b) => { b.says_zh = "取消夜間公車。"; }), "Offered"); assert.equal(verdict((b) => { b.vote.a = { yes: 900, all: 900 }; b.vote.b = { yes: 4, all: 4 }; }), "Offered"); assert.equal(verdict((b) => { b.vote.b = { yes: 2, all: 7 }; }), "Fell"); assert.equal(verdict((b) => { b.vote.a = { yes: 900, all: 9 }; }), "Fell");
+  assert.match(after_(({ q }) => { q("q005").participant_id = q("q004").participant_id; }).open, /The same person asked on both sides/);
   const one = after_(({ arc, reply }) => { arc.bridges[1].b = []; reply("q007").role = "Chorus"; reply("q002").role = "Crystalliser"; });
   assert.match(one.open, /both sides/); assert.doesNotMatch(one.html, /fewer tired drivers<\/span>.*class="arch"/); assert.equal(one.html.match(/<article class="bridge /g).length, 1);
 });
@@ -88,6 +89,7 @@ test("other things that keep it a draft", () => {
   assert.match(after_(({ reply }) => { delete reply("q003").reply_zh; }).open, /Not translated into zh-TW: q003/);
   assert.match(after_(({ reply }) => { delete reply("q009").gloss; }).open, /not given in en-GB: q009/);
   assert.match(after_(({ reply }) => { reply("q001").reply = "Thank you for asking, Ada. What a good question."; reply("q003").reply = "Thank you for asking, Tom. What a good question."; }).open, /same reply under different names: q001 = q003/);
+  assert.match(after_(({ reply }) => { const [a, t] = [reply("q001"), reply("q003")]; [a.reply, t.reply] = [t.reply, a.reply]; }).open, /calls somebody else by name: q001 speaks of Tom, q003 speaks of Ada/);
   assert.match(after_(({ takes }) => { takes.takes.pop(); }).open, /A beat without an answer: b4/);
   assert.match(after_(({ reply }) => { reply("q001").reply += " And so — on."; }).open, /“—”, which .* rules out: q001/);
   const files = Object.fromEntries(Object.keys(load(EXAMPLE)).map((k) => [k, null])), e = edition(files); assert.match(findings(files, e, page(e, findings(files, e))).open[0], /Not there yet: questions\.json/);
@@ -135,7 +137,8 @@ test("a file that does not fit is told in plain words", () => {
   assert.match(spoil("arc.json", (x) => { delete x.beats[1].member_qids; }), /arc\.json: beats\[1\]\.member_qids is missing/);
   assert.match(spoil("questions.json", (x) => { x.questions[0].qid = '"><img src=x>'; }), /questions\[0\]\.qid should be a short name/);
   assert.match(spoil("questions.json", (x) => { x.questions[2].text = " "; }), /questions\[2\]\.text should be a text that is not empty/);
-  assert.match(spoil("arc.json", (x) => { x.bridges[0].vote.a.yes = "7"; }), /vote\.a\.yes should be a whole number/); assert.equal(spoil("meta.json", () => {}), "");
+  assert.match(spoil("arc.json", (x) => { x.bridges[0].vote.a.yes = "7"; }), /vote\.a\.yes should be a whole number/);
+  assert.match(spoil("meta.json", (x) => { x.changes[0].date = "2027-02-31"; }), /changes\[0\]\.date should be a day/); assert.match(spoil("arc.json", (x) => { x.beats[0].beat_id = "talk"; }), /beats\[0\]\.beat_id should be a short name/); assert.equal(spoil("meta.json", () => {}), "");
 });
 
 test("letters and translations are gathered, and what was there stays", () => {

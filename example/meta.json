@@ -10,13 +10,13 @@
     "—"
   ],
   "event": "Night bus hearing, Port Ellery (an invented example)",
-  "event_zh": "埃勒里港夜間公車公聽會（虛構的示範）",
+  "event_zh": "埃勒里港夜間公車公聽會（虛構範例）",
   "title": "Can I get home?",
   "title_zh": "我回得了家嗎？",
   "standfirst": "{asked} questions in {languages} languages came to a hearing that never took place. The town, its people and all figures are invented. The page is real: it is made from the files beside it.",
-  "standfirst_zh": "{asked} 則提問、{languages} 種語言，來自一場從未舉行的公聽會。小鎮、人物和數字都是虛構的，這一頁則是真的，由旁邊的檔案做成。",
+  "standfirst_zh": "{asked} 則提問、{languages} 種語言，來自一場從未舉行的公聽會。小鎮、人物和數字都是虛構的；網頁是真的，用的就是同一個資料夾裡的檔案。",
   "made": "Invented for this example. On your own page, say here who sorted the questions, who wrote the replies, who read them and which tools helped.",
-  "made_zh": "這裡的內容是為示範而寫。在你自己的頁面上，請在這裡說明誰整理提問、誰寫回覆、誰讀過，以及用了哪些工具。",
+  "made_zh": "這些內容都是為了示範而虛構的。製作自己的頁面時，請在這裡說明誰整理提問、誰寫回覆、誰讀過，以及用了哪些工具。",
   "close_line": "The last bus has gone. The conversation goes on.",
   "close_line_zh": "末班車開走了，談話還沒有結束。",
   "phases": {
