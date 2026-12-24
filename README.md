@@ -33,7 +33,13 @@ The example is an invented hearing about night buses: 14 questions, of which one
 
 Steps 2 to 7 can be done by hand in a text editor, or by any capable language model with the briefs in `references/`. Copy the files of `example/` to see their shape. `build` always writes a page, and the page is marked as a draft while anything is open. `check` fails until nothing is.
 
-If the program does not know which column holds the questions, it lists the columns and asks: `--question "What would you ask?"`. When you read a later export into the same folder, new questions get new numbers, and a question that has gone from the export counts as taken back.
+If the program does not know which column holds the questions, it lists the columns and asks. Then name it:
+
+```bash
+node ug.mjs read answers.csv mine --question "What would you ask?"
+```
+
+When you read a later export into the same folder, new questions get new numbers, and a question that has gone from the export counts as taken back.
 
 ## What the receipt promises
 
@@ -42,8 +48,8 @@ The rules that must not slip are written in [Bend](https://bend-lang.com) and pr
 - Whoever has no reply is named, wherever they stand in the list. A blank reply is none.
 - The loop does not close while somebody is without a place or a reply, stands in two places, or has two replies.
 - A question that was taken back is gone from every part of the page.
-- What a question did follows from the talk and not from what somebody typed: a part was built on it (**Crystalliser**), it stands on one side of a **Bridge**, it was the only one of its kind (**Keeper**) or it was one of several (**Chorus**).
-- A bridge has different people on both sides. It is called uncommon ground only when at least five people on *each* side were asked about that very sentence and at least three in five agree. No crowd on one side makes up for the other. Change the sentence, and nobody has agreed yet.
+- What a question did follows from the talk and not from what somebody typed: a part was built on it (**Crystalliser**), it stands on one side of a **Bridge**, it was the only one of its kind (**Keeper**) or it was one of several (**Chorus**). If more than one is true, the first counts.
+- A bridge has different people on both sides. It is called uncommon ground only when at least five people on *each* side were asked about that very sentence and at least three in five agree. Nobody can agree without having answered, and no crowd on one side makes up for the other. Change the sentence, and nobody has agreed yet.
 - An answer without a source says so.
 
 It does not promise that a reply is right, that anybody agrees with it or that nobody is missing from the list. The page says that too. Those are for people to judge: `check` prints what to look at.
@@ -57,6 +63,18 @@ It does not promise that a reply is right, that anybody agrees with it or that n
 - **Bring it back.** Post each reply where the question was asked, or send the link. `yourpage.html#q007` opens that reply.
 
 ## Files
+
+A cluster in `clusters.json` and the part of the talk in `arc.json` that answers it:
+
+```json
+{ "id": "c1", "title": "Getting home after a late shift", "representative_qid": "q002", "member_qids": ["q001", "q002"] }
+```
+
+```json
+{ "beat_id": "b1", "order": 1, "cluster_id": "c1", "title": "Getting home", "ache": "…", "member_qids": ["q001", "q002"], "voices_to_name": ["q002"] }
+```
+
+All files, with everything that they can hold:
 
 - `questions.json`: `{ questions: [{ qid, code, lang, text, name, upvotes, status }] }`. `Withdrawn` and `Held` stay in the file and out of the page.
 - `clusters.json`: `{ clusters: [{ id, title, representative_qid, member_qids }], notable_singletons: [{ qid, why }] }`.

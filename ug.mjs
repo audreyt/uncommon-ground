@@ -33,11 +33,11 @@ const commands = {
     const file = join(dir, "questions.json"), before = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")).questions : undefined, r = questions(source, { question, before });
     mkdirSync(dir, { recursive: true }); json(file, { meta: { source: basename(source) }, questions: r.questions });
     const live = r.questions.filter(isLive), langs = [...Map.groupBy(live, (q) => q.lang)].map(([lang, qs]) => `${lang} ${qs.length}`).join(", ");
-    console.log(`${r.questions.length} questions in ${file}: ${live.length} to answer (${langs}), ${r.questions.filter(isWithdrawn).length} taken back${r.gone ? `, of which ${r.gone} are gone from this export` : ""}, ${r.questions.filter((q) => !isLive(q) && !isWithdrawn(q)).length} held back by the host.`);
-    console.log(`Columns: ${Object.entries(r.used).map(([k, v]) => `${k} = "${v}"`).join(", ")}.${r.alike ? ` ${r.alike} groups say almost the same; they share a dup_group.` : ""}`);
+    console.log(`${r.questions.length} ${r.questions.length === 1 ? "question" : "questions"} in ${file}: ${live.length} to answer (${langs}), ${r.questions.filter(isWithdrawn).length} taken back${r.gone ? `, of which ${r.gone} are gone from this export` : ""}, ${r.questions.filter((q) => !isLive(q) && !isWithdrawn(q)).length} held back by the host.`);
+    console.log(`Columns: ${Object.entries(r.used).map(([k, v]) => `${k} = "${v}"`).join(", ")}.${r.unused.length ? ` Not used: ${r.unused.join(", ")}.` : ""}${r.alike ? ` ${r.alike} groups say almost the same; they share a dup_group.` : ""}`);
   },
   roles([dir]) {
-    const { e } = see(dir);
+    const { e } = see(dir); console.log("qid\tbeat\trole");
     for (const q of e.asked) console.log([q.id, q.beat ?? "no beat", q.role, q.role === "Chorus" ? `one of ${q.together}` : ""].join("\t").trimEnd());
   },
   gather([dir]) {
@@ -62,7 +62,7 @@ const commands = {
     const file = join(dir, "takes.json"), takes = JSON.parse(readFileSync(file, "utf8")), report = await lookUp(takes, { today: new Date().toLocaleDateString("sv") });
     json(file, takes); report.forEach(({ ok, line }) => console.log(`${ok ? "found  " : "OPEN   "}${line}`)); process.exitCode = report.every((r) => r.ok) ? 0 : 1;
   },
-  check([dir]) { const seen = see(dir); receipt(seen); process.exitCode = seen.found.open.length ? 1 : 0; },
+  check([dir]) { const seen = see(dir); receipt(seen); console.log(seen.found.open.length ? "\nNot ready to publish." : `\nNothing is open.${seen.found.look.length ? " Look at the notes above before you publish." : ""}`); process.exitCode = seen.found.open.length ? 1 : 0; },
   build([dir]) { const seen = see(dir), file = join(dir, "uncommon-ground.html"); writeFileSync(file, seen.html); receipt(seen); console.log(`\n${seen.found.open.length ? "Draft" : "Page"}: ${file}`); },
 };
 

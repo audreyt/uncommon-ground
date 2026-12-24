@@ -54,8 +54,9 @@ test("the role follows from the talk", () => {
 });
 
 test("it is uncommon ground only when both sides agree on this very sentence", () => {
+  assert.match(after_(({ arc }) => { arc.bridges[0].vote.a = { yes: 900, all: 9 }; }).open, /More people agree than have answered/);
   const verdict = (change) => after_(({ arc }) => change(arc.bridges[0])).html.match(/<article class="bridge (\w+)">/)[1];
-  assert.equal(verdict(() => {}), "Uncommon"); assert.equal(verdict((b) => { b.says += " For now."; }), "Offered"); assert.equal(verdict((b) => { b.vote.a = { yes: 900, all: 900 }; b.vote.b = { yes: 4, all: 4 }; }), "Offered"); assert.equal(verdict((b) => { b.vote.b = { yes: 2, all: 7 }; }), "Fell");
+  assert.equal(verdict(() => {}), "Uncommon"); assert.equal(verdict((b) => { b.says += " For now."; }), "Offered"); assert.equal(verdict((b) => { b.vote.a = { yes: 900, all: 900 }; b.vote.b = { yes: 4, all: 4 }; }), "Offered"); assert.equal(verdict((b) => { b.vote.b = { yes: 2, all: 7 }; }), "Fell"); assert.equal(verdict((b) => { b.vote.a = { yes: 900, all: 9 }; }), "Fell");
   const one = after_(({ arc, reply }) => { arc.bridges[1].b = []; reply("q007").role = "Chorus"; reply("q002").role = "Crystalliser"; });
   assert.match(one.open, /both sides/); assert.doesNotMatch(one.html, /fewer tired drivers<\/span>.*class="arch"/); assert.equal(one.html.match(/<article class="bridge /g).length, 1);
 });
@@ -112,7 +113,7 @@ function xlsx(rows) {
 }
 
 test("exports of Slido, Vevox, Polis, Google Forms and a bare list are read", () => {
-  const slido = [["Question text", "Participant name", "Upvotes", "Status"], ["Why & how?", "Ada", "3", "Live"], ["", "", "", ""], ["漢字は？", "", "1", "Rejected"]];
+  const slido = [["Question text", "Participant name", "Upvotes", "Status"], ["Why & how?", "Ada", "3", "Live"], ["", "", "", ""], ["漢字は？", "", "1", "waiting for the mayor"]];
   for (const file of [put("a.xlsx", xlsx(slido)), put("a.csv", `\ufeff${slido.map((r) => r.join(",")).join("\r\n")}`), put("a.tsv", slido.map((r) => r.join("\t")).join("\n"))]) {
     assert.deepEqual(questions(file).questions.map((q) => [q.qid, q.code, q.text, q.name, q.upvotes, q.status]), [["q001", "EN-001", "Why & how?", "Ada", 3, "Live"], ["q002", "JA-002", "漢字は？", "", 1, "Held"]]);
   }
@@ -127,6 +128,14 @@ test("exports of Slido, Vevox, Polis, Google Forms and a bare list are read", ()
 test("a question keeps its number when the export is read again", () => {
   const first = questions(put("1.csv", "Question text,Participant ID\nOne?,a\nTwo?,b\nThree?,c\n")).questions, second = questions(put("2.csv", "Question text,Participant ID\nNew?,d\nThree?,c\nOne?,a\n"), { before: first });
   assert.deepEqual(second.questions.map((q) => [q.qid, q.text, q.status]), [["q001", "One?", "Live"], ["q002", "Two?", "Withdrawn"], ["q003", "Three?", "Live"], ["q004", "New?", "Live"]]); assert.equal(second.gone, 1);
+});
+
+test("a file that does not fit is told in plain words", () => {
+  const dir = join(tmp, "shape"); cpSync(EXAMPLE, dir, { recursive: true }); const spoil = (name, change) => { const file = join(dir, name), was = readFileSync(file, "utf8"), x = JSON.parse(was); change(x); writeFileSync(file, JSON.stringify(x)); try { load(dir); return ""; } catch (e) { return e.message; } finally { writeFileSync(file, was); } };
+  assert.match(spoil("arc.json", (x) => { delete x.beats[1].member_qids; }), /arc\.json: beats\[1\]\.member_qids is missing/);
+  assert.match(spoil("questions.json", (x) => { x.questions[0].qid = '"><img src=x>'; }), /questions\[0\]\.qid should be a short name/);
+  assert.match(spoil("questions.json", (x) => { x.questions[2].text = " "; }), /questions\[2\]\.text should be a text that is not empty/);
+  assert.match(spoil("arc.json", (x) => { x.bridges[0].vote.a.yes = "7"; }), /vote\.a\.yes should be a whole number/); assert.equal(spoil("meta.json", () => {}), "");
 });
 
 test("letters and translations are gathered, and what was there stays", () => {

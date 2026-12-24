@@ -32,6 +32,7 @@ is("a crowd on one shore, four answers on the other", stands({ one: { yes: 9000,
 is("a crowd on one shore, most of the other against it", stands({ one: { yes: 9000, all: 9000 }, other: { yes: 2, all: 7 } }), "Fell");
 is("the other way round", stands({ one: { yes: 2, all: 7 }, other: { yes: 9000, all: 9000 } }), "Fell");
 is("exactly three in five", stands({ one: { yes: 3, all: 5 }, other: { yes: 6, all: 10 } }), "Uncommon");
+is("more agree than have answered", stands({ one: { yes: 900, all: 9 } }) === "Uncommon", false);
 is("nobody on one shore", stands({ b: [] }), "OneShore");
 is("one person on both", stands({ b: ["q2", "q1"] }), "OneShore");
 

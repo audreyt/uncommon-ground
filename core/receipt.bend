@@ -121,11 +121,11 @@ def heard(c: Count) -> Bool:
     case Count{yes, all}:
       Nat.is_le(5n, all)
 
-# At least five answers, and at least three in five agree.
+# At least five answers, and at least three in five agree. Nobody can agree without having answered.
 def agrees(c: Count) -> Bool:
   match c:
-    case Count{yes, +all}:
-      Bool.and(Nat.is_le(5n, all), Nat.is_le(Nat.mul(all, 3n), Nat.mul(yes, 5n)))
+    case Count{+yes, +all}:
+      Bool.and(Nat.is_le(5n, all), Bool.and(Nat.is_le(yes, all), Nat.is_le(Nat.mul(all, 3n), Nat.mul(yes, 5n))))
 
 def refuses(+c: Count) -> Bool:
   Bool.and(heard(c), Bool.not(agrees(c)))

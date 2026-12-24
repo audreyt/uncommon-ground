@@ -282,7 +282,7 @@ function $heard(_c_0) {
 function $agrees(_c_0) {
   const _yes_0 = _c_0["yes"];
   const _all_0 = _c_0["all"];
-  return $Bool_and($$Nat_is_le(5, _all_0), $$Nat_is_le(nat_chk(_all_0 * 3), nat_chk(_yes_0 * 5)));
+  return $Bool_and($$Nat_is_le(5, _all_0), $$Bool_and($$Nat_is_le(_yes_0, _all_0), $$Nat_is_le(nat_chk(_all_0 * 3), nat_chk(_yes_0 * 5))));
 }
 
 function $refuses(_c_0) {

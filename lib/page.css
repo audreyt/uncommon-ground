@@ -157,6 +157,8 @@ h1.long { font-size: clamp(2.2rem, 5vw, 3.4rem); }
   .bar, .find, .map, .letter footer, .skip { display: none; }
   details::details-content { content-visibility: visible; block-size: auto; }
   .beat header { position: static; }
+  .open .wrap { display: block; }
+  h2, h3, .voice summary { break-after: avoid; }
   .letter, .bridge, .slip { break-inside: avoid; }
   body.one > :not(main), body.one main > :not(#replies), body.one #replies .wrap > :not(.group), body.one .group > :not(.voice.this), body.one .group:not(:has(.this)) { display: none; }
 }

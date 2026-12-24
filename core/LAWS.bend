@@ -314,6 +314,13 @@ law four_answers_are_too_few:
   for +yes: Nat
   {R.agrees(R.Count{yes, 4n}) == False{} : Bool}
 
+# More people cannot agree than have answered.
+law nobody_agrees_without_an_answer:
+  for +yes: Nat
+  for +all: Nat
+  for too_many: {Nat.is_le(yes, all) == False{} : Bool}
+  {R.agrees(R.Count{yes, all}) == False{} : Bool}
+
 # Three in five agree, and two in five do not.
 law three_in_five_agree:
   {R.agrees(R.Count{3n, 5n}) == True{} : Bool}

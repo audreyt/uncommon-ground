@@ -406,6 +406,10 @@ def L.both_shores_make_it(here, there, says, put, one, other, shores, this_one, 
 def L.four_answers_are_too_few(yes):
   {==}
 
+def L.nobody_agrees_without_an_answer(yes, all, too_many):
+  later(Nat.is_le(5n, all), Bool.and(Nat.is_le(yes, all), Nat.is_le(Nat.mul(all, 3n), Nat.mul(yes, 5n))),
+    first(Nat.is_le(yes, all), Nat.is_le(Nat.mul(all, 3n), Nat.mul(yes, 5n)), too_many))
+
 def L.three_in_five_agree():
   {==}
 
