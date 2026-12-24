@@ -1,71 +1,57 @@
-# Brief — Stage 2: design the uncommon-ground arc
+# Step 3: one talk out of all questions
 
-You are sequencing the clusters from `clusters.json` into a single **coherent, satisfying
-narrative arc** for an "Ask Audrey" session. The arc is the spine of the published artifact and
-of the live answers. Output `arc.json`.
+Order the groups of `clusters.json` into one talk that somebody could give without notes. Write `arc.json`. The talk is built by the method that it speaks for: first listen to everybody, then answer.
 
-## What "uncommon ground" means here
+## What uncommon ground means
 
-Not *common ground* (the lowest-common-denominator everyone already shares), but **uncommon
-ground**: a higher bridge that lets people who asked *opposing* questions both feel answered
-without either being flattened. The arc's job is to take the full ingested pool (every qid in `questions.json`) — anxious, hopeful,
-sceptical, multilingual voices — and resolve them into a small number of bridges. The medium is
-the message: the talk is built by the broad-listening method it describes.
+Not common ground, the little that everybody shares anyway. **Uncommon ground** is a sentence on which people agree who asked for opposite things, and neither side has to give up what it came for. You can offer such a sentence. Only the people on both sides can say that it holds.
 
-## Ordering principles
+## Order
 
-1. **Open on the shared ache, not on AI.** Start where almost everyone already stands — what
-   education is *for* when the world feels chaotic (the highest-upvoted opening question). Name
-   the fear before the cure.
-2. **Move Education → AI → Trust, but braid, don't silo.** The pillars interleave; each beat
-   should hand off to the next with a one-line bridge.
-3. **Put the sharpest tension in the middle, resolved by a bridge.** e.g. *prohibit vs allow AI*,
-   *privacy vs competitiveness*, *access equalises vs interpretation-gap widens*. The bridge is
-   the beat's gift.
-4. **Handle the geopolitics beat with diplomatic neutrality** (US-China, authoritarian data,
-   middle powers). Critique mechanisms and trade-offs, never people, parties, or countries.
-   Audrey speaks as a bridge-builder, not a partisan.
-5. **Place the personal/most-human beat near the close** (e.g. the question asking whether
-   Audrey herself ever fears the future). Let the arc breathe before it lands.
-6. **Close warm, hopeful, and a little playful.** Her register is a proven peer, not an oracle;
-   leave the room with agency, not a warning.
+1. **Begin with what hurts, not with the topic.** Start where most of them already stand. Often that is the question with the most votes.
+2. **Let each part hand over to the next** with one line. Do not work through one subject after another like a list.
+3. **Put the sharpest disagreement in the middle**, with its bridge.
+4. **Criticise rules and trade-offs, never people, parties or countries.** Where a question touches a live conflict, somebody who lives inside it must be able to listen.
+5. **Put the most personal question near the end**, and close with something that people can do.
 
-## Beat shape (each entry in arc.json)
+Four to ten parts. A hearing with 40 questions needs fewer than a summit with 300.
 
-```
+## Each beat
+
+```json
 {
-  "beat_id": "b1",
-  "order": 1,
-  "phase": "Education | AI | Trust",
-  "cluster_id": "c1",
-  "title": "...",                 // short, evocative (not the cluster's dry label)
-  "ache": "...",                  // the human need this beat meets, one sentence
-  "the_turn": "...",              // the reframe / bridge this beat performs
-  "member_qids": [...],           // carried from the cluster (everyone in this beat)
-  "voices_to_name": [...],        // qids to name-check so they feel seen
-  "bridge_to_next": "..."         // one line handing off to the next beat
+  "beat_id": "b1", "order": 1, "cluster_id": "c1", "phase": "…",
+  "title": "short, in words that an asker would use",
+  "ache": "what these people need, in one sentence",
+  "the_turn": "how the talk looks at it differently from here on",
+  "member_qids": ["every question of the group"],
+  "voices_to_name": ["one to four that are quoted here"],
+  "bridge_to_next": "one line"
 }
 ```
 
-Plus top-level: `arc_title`, `arc_throughline` (one sentence naming the spine), `bridges`
-(the 2-4 uncommon-ground tension pairs and which beats resolve them), and an `opening` and
-`closing` note.
+The `representative_qid` of the cluster is the question on which the beat is built. Choose it for what it says and not for its votes. Whoever asked it will be told so.
 
-## Method (council)
+## Bridges
 
-- **Drafter (`slow`)** — generate 3 alternative arc orderings + throughlines (best-of-N); score
-  each on coherence, emotional payoff, and how well the bridges resolve real tensions.
-- **jdd-kami (`agent(model="jdd-kami")`)** — voice/care: does the arc speak *with* the questioners,
-  not about them? Is anyone's ache flattened? Does the throughline sound like Audrey?
-- **Adversary (`advisor`)** — exposure: does any beat's framing expose her diplomatically, or read
-  as endorsing a party/country? Flag the geopolitics beat especially.
-- **Judge (main thread)** — synthesise one arc; it does not have to win every vote, it has to
-  cohere and stay true to her voice. Reuse your harness’s standard council invocation for
-  every seat.
+```json
+{
+  "tension": "Later buses, or quiet nights",
+  "a": ["q001", "q004"], "b": ["q003", "q005"],
+  "says": "One sentence that people on both sides could agree with.",
+  "resolved_in": "b2", "note": "optional"
+}
+```
 
-## Stop conditions
+Find the people first and the tension after them. For each side name the questions whose askers want that side, and read them again: would the asker nod? If you find nobody for one side, there is no bridge, however well it sounds. A dilemma that one person describes is not two sides.
 
-- Every cluster appears in exactly one beat; every qid in the pool is carried.
-- The throughline can be said in one sentence from memory.
-- The adversary seat flags no unresolved exposure on the sensitive beats.
-- kami confirms the arc is *hers*, not a ghost's.
+`vote` stays out. It is added when people on both sides were asked about `says`: `{ "asked": "the very sentence", "on": "2027-03-18", "a": { "yes": 7, "all": 9 }, "b": { "yes": 5, "all": 6 } }`. Everybody who answered counts in `all`, also those who could not decide.
+
+## Who reads it
+
+Draft at least three orders and compare them. Then one reader asks whether the talk speaks *with* the people who asked or about them. Another asks what a hostile listener would quote. One person decides.
+
+## Done when
+
+- `node ug.mjs check DIR` finds no question without a place, and no bridge with one side.
+- You can say in one sentence, from memory, what holds the talk together. That sentence is `arc_throughline`.

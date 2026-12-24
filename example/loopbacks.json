@@ -1,0 +1,104 @@
+{
+  "loopbacks": [
+    {
+      "qid": "q001",
+      "beat_id": "b1",
+      "role": "Bridge",
+      "reply": "If the trial goes ahead, yes, Ada: the last bus on the main road would leave at two. On the other side of the same road people asked for their sleep, so the answer has a condition. After midnight only electric buses run, and they stay off the side streets.",
+      "reply_zh": "Ada，試辦通過的話，會的：幹道的末班車改到凌晨兩點。同一條路上也有人想好好睡覺，所以答案附帶條件：午夜之後只跑電動公車，而且不進巷弄。",
+      "gloss_zh": "午夜之後還有公車嗎？"
+    },
+    {
+      "qid": "q002",
+      "beat_id": "b1",
+      "role": "Crystalliser",
+      "reply": "You finish at one, and the last bus left at eleven. The evening began with your question, because a hospital cannot run on people who cannot get home. During the trial a bus stops at the east gate at ten past one. If your ward lets you go later than that, tell us and we will move it.",
+      "reply_zh": "你一點下班，末班車十一點就開走了。那天晚上從你的提問談起，因為醫院不能靠回不了家的人撐著。試辦期間，一點十分會有一班車停在東側門。如果你們病房更晚才放人，請告訴我們，我們會調整時間。",
+      "gloss_zh": "我在醫院的班到凌晨一點結束，要怎麼回家？"
+    },
+    {
+      "qid": "q003",
+      "beat_id": "b2",
+      "role": "Crystalliser",
+      "reply": "It should not, Tom. What stood under your window was a diesel engine, and none of those runs after eleven in this plan. The electric buses stay on the main road, and a meter on your street will count the noise for three months. If they still wake you, the figures will say so, and so can you.",
+      "reply_zh": "Tom，不應該。停在你窗下的是柴油引擎，而這個方案在十一點後不跑柴油車。電動公車只走幹道，你那條街會裝噪音計，連續量三個月。如果還是吵醒你，數字會說話，你也可以說話。",
+      "gloss_zh": "凌晨兩點，為什麼我家臥室的窗下要有引擎聲？"
+    },
+    {
+      "qid": "q004",
+      "beat_id": "b1",
+      "role": "Bridge",
+      "reply": "Two hours of wages for one ride home: that sentence of yours was read aloud at the hearing. The night bus costs what the day bus costs. People on the main road want to sleep and you want to get home, and both can be done if the bus is quiet.",
+      "reply_zh": "叫車一趟就花掉兩小時的工資，你這句話在會上被唸了出來。夜間公車的票價和白天一樣。住在幹道旁的人想睡覺，你想回家；只要車子夠安靜，兩件事都做得到。",
+      "gloss": "After a night shift, one taxi ride costs two hours of wages. Could the buses run later?"
+    },
+    {
+      "qid": "q005",
+      "beat_id": "b2",
+      "role": "Bridge",
+      "reply": "You gave us two choices, quiet buses or none, and we took the first. After eleven only electric buses run, at thirty kilometres an hour, and they do not turn into the side streets. If they cannot keep that promise, your second choice is still open after three months.",
+      "reply_zh": "你給了兩個選項：安靜的公車，或是乾脆不要。我們選了第一個。十一點後只跑電動公車，時速三十公里，不進巷弄。如果做不到，三個月後你的第二個選項仍然有效。",
+      "gloss_zh": "十一點以後，公車能不能安靜一點，或乾脆不要開？"
+    },
+    {
+      "qid": "q006",
+      "beat_id": "b1",
+      "role": "Chorus",
+      "reply": "Yes, Rosa. At the four busiest stops somebody from the town will wait until the last bus has gone, and after eleven the driver may let you out between two stops. Whoever is afraid to wait alone ends up staying at home. So this stands in the plan and not in the small print.",
+      "reply_zh": "Rosa，會的。四個最多人的站牌，鎮公所會派人待到末班車開走；十一點後，你可以請司機在兩站之間讓你下車。不敢一個人等車，最後就只好不出門，所以這件事寫在計畫裡，不是寫在附註裡。",
+      "gloss": "Will somebody be at the stop if I am afraid to wait there alone?",
+      "gloss_zh": "如果我不敢一個人等車，站牌那裡會有人嗎？",
+      "reply_es": "Sí, Rosa. En las cuatro paradas con más gente habrá una persona del ayuntamiento hasta que salga el último autobús, y a partir de las once el conductor podrá dejarte bajar entre dos paradas. Quien tiene miedo de esperar sola acaba quedándose en casa. Por eso está en el plan y no en la letra pequeña."
+    },
+    {
+      "qid": "q007",
+      "beat_id": "b3",
+      "role": "Bridge",
+      "reply": "Thirty years of nights is a long time, and your father should not carry this plan as well. No driver will work more than two nights in a row, and nights will be paid better. We have not asked the drivers yet whether that is enough. We would like to ask him first.",
+      "reply_zh": "三十年的夜班很長，不該再把這個計畫壓在你父親身上。司機不會連續上超過兩個夜班，夜班的薪資也會更高。這樣夠不夠，我們還沒有問過司機，希望第一個就問他。",
+      "gloss_zh": "誰來開車？我父親開了三十年夜班，他累了。"
+    },
+    {
+      "qid": "q008",
+      "beat_id": "b3",
+      "role": "Crystalliser",
+      "reply": "Three months cost 84,000, and nothing is cut for them. The money comes from the parking fund, which had 110,000 left last year. That pays for a trial and not for good. If the buses stay, they need a line of their own in the budget, and before the vote you will see what stands against it.",
+      "reply_zh": "三個月要八萬四千元，不必為此刪減別的項目。經費來自停車基金，去年還剩十一萬元。這筆錢夠試辦，不夠長期經營。如果公車要留下來，預算裡就得有自己的一項；表決之前，你會看到它和什麼相衝突。",
+      "gloss_zh": "這要花多少錢？為了付這筆錢會刪掉什麼？"
+    },
+    {
+      "qid": "q009",
+      "beat_id": "b4",
+      "role": "Keeper",
+      "reply": "We do not know. You alone asked whether late buses keep young people here, and there are no figures yet. During the trial we will ask passengers under thirty where they are going, and publish what they say with the other results.",
+      "reply_zh": "我們不知道。公車開得晚能不能留住年輕人，只有你問到，目前也沒有數字。試辦期間，我們會問三十歲以下的乘客要去哪裡，再把他們的回答和其他結果一起公布。",
+      "gloss": "Do you think young people will stay in the town if the buses run late?",
+      "gloss_zh": "如果公車開得晚，你認為年輕人會留在鎮上嗎？",
+      "reply_ja": "分かりません。この点を尋ねたのはあなただけで、まだ数字もありません。試行期間中に三十歳未満の乗客に行き先を尋ね、その答えをほかの結果と一緒に公表します。"
+    },
+    {
+      "qid": "q010",
+      "beat_id": "b4",
+      "role": "Crystalliser",
+      "reply": "We can, Jo, and your three months became the plan: from 1 April to 30 June, with the day of the decision set before the first bus leaves. A trial is honest only if it can fail. So we have written down beforehand what would make us stop.",
+      "reply_zh": "Jo，可以，你說的三個月就成了這個方案：四月一日到六月三十日，第一班車開出之前先定好做決定的日子。試辦要誠實，就得允許失敗，所以我們事先寫下了哪些情形會讓我們喊停。",
+      "gloss_zh": "在永久決定之前，能不能先試三個月？"
+    },
+    {
+      "qid": "q011",
+      "beat_id": "b1",
+      "role": "Keeper",
+      "reply": "It can. All four night buses have a ramp and a place for a wheelchair. The kerb at the east gate is too high, though, and we had missed that until you asked. It will be lowered before the first bus leaves.",
+      "reply_zh": "可以。四輛夜間公車都有斜坡板和輪椅位。不過東側門的路緣太高，你問了我們才發現。第一班車開出之前會先把它降低。",
+      "gloss": "Can a wheelchair get onto the night buses?"
+    },
+    {
+      "qid": "q012",
+      "beat_id": "b4",
+      "role": "Chorus",
+      "reply": "On this page on the first Monday of every month, and on paper in the library. The council reads the results on 5 July, and you may sit in. The names of its nine members stand under the agenda, so you can ask each of them what they made of the figures.",
+      "reply_zh": "每個月第一個星期一公布在這一頁，圖書館也有紙本。議會在七月五日讀這些結果，開放旁聽。九位議員的名字列在議程底下，你可以逐一問他們怎麼看這些數字。",
+      "gloss_zh": "結果會公布在哪裡？誰會讀？"
+    }
+  ]
+}

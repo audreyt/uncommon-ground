@@ -1,0 +1,37 @@
+{
+  "languages": [
+    "en-GB",
+    "zh-TW"
+  ],
+  "names": true,
+  "contact": "hearing@example.org",
+  "date": "2027-03-20",
+  "avoid": [
+    "—"
+  ],
+  "event": "Night bus hearing, Port Ellery (an invented example)",
+  "event_zh": "埃勒里港夜間公車公聽會（虛構的示範）",
+  "title": "Can I get home?",
+  "title_zh": "我回得了家嗎？",
+  "standfirst": "{asked} questions in {languages} languages came to a hearing that never took place. The town, its people and all figures are invented. The page is real: it is made from the files beside it.",
+  "standfirst_zh": "{asked} 則提問、{languages} 種語言，來自一場從未舉行的公聽會。小鎮、人物和數字都是虛構的，這一頁則是真的，由旁邊的檔案做成。",
+  "made": "Invented for this example. On your own page, say here who sorted the questions, who wrote the replies, who read them and which tools helped.",
+  "made_zh": "這裡的內容是為示範而寫。在你自己的頁面上，請在這裡說明誰整理提問、誰寫回覆、誰讀過，以及用了哪些工具。",
+  "close_line": "The last bus has gone. The conversation goes on.",
+  "close_line_zh": "末班車開走了，談話還沒有結束。",
+  "phases": {
+    "What people need": {
+      "label_zh": "大家需要什麼"
+    },
+    "What it takes": {
+      "label_zh": "要付出什麼"
+    }
+  },
+  "changes": [
+    {
+      "date": "2027-03-22",
+      "what": "The time at the east gate was wrong. It is ten past one, not ten to one.",
+      "what_zh": "東側門的時間寫錯了，是一點十分，不是十二點五十分。"
+    }
+  ]
+}

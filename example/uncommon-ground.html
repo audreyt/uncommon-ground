@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can I get home? · Night bus hearing, Port Ellery (an invented example)</title>
+<meta name="description" content="12 questions in 4 languages came to a hearing that never took place. The town, its people and all figures are invented. The page is real: it is made from the files beside it.">
+<meta property="og:title" content="Can I get home? · Night bus hearing, Port Ellery (an invented example)">
+<meta property="og:description" content="12 questions in 4 languages came to a hearing that never took place. The town, its people and all figures are invented. The page is real: it is made from the files beside it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6.5' fill='%230f1923'/%3E%3Cpath d='M5 22 Q16 4 27 22' fill='none' stroke='%23c9a961' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>*, *::before, *::after { box-sizing: border-box; margin: 0; }
+:root {
+  color-scheme: light dark;
+  --paper: #faf8f5; --card: #fff; --ink: #14202b; --text: #2c3a47; --soft: #566172; --line: #ddd6ca; --gold: #7a5f22; --wash: #f3ede2; --slip: #fffdf8;
+  --p0: #7a5f22; --p1: #1d6c77; --p2: #80456f; --p3: #4c6331; --p4: #93472a; --p5: #3f5687;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Songti TC", "Noto Serif TC", "Noto Serif CJK TC", "PMingLiU", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #131a22; --card: #1a232d; --ink: #f0ebe1; --text: #cfcabf; --soft: #9ba6b5; --line: #35404c; --gold: #d3b46c; --wash: #1d2731; --slip: #202a35;
+    --p0: #d3b46c; --p1: #62c4d2; --p2: #d9a3cb; --p3: #a9c486; --p4: #e09b7d; --p5: #9db3e4;
+  }
+}
+html { background: var(--paper); scroll-padding-top: 4.5rem; }
+body { font: 1.0625rem/1.65 var(--sans); color: var(--text); -webkit-text-size-adjust: 100%; }
+:lang(zh), :lang(ja) { line-break: strict; overflow-wrap: anywhere; }
+a { color: var(--gold); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 3px solid var(--p1); outline-offset: 3px; border-radius: 3px; }
+h1, h2, h3, .big { font-family: var(--serif); color: var(--ink); font-weight: 500; line-height: 1.2; text-wrap: balance; }
+h2 { font-size: clamp(1.75rem, 4vw, 2.4rem); }
+h3 { font-size: 1.3rem; }
+ul, ol, dl { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.wrap { max-width: 68rem; margin-inline: auto; padding-inline: clamp(1.1rem, 4vw, 2.5rem); }
+.lede { max-width: 42rem; margin-top: .5rem; color: var(--soft); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 9; background: var(--card); padding: .6rem 1rem; border-radius: 0 0 6px 6px; }
+.skip:focus { top: 0; }
+[hidden] { display: none !important; }
+
+.bar { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--line); font-size: .9375rem; }
+.bar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem 1.4rem; padding-block: .35rem; }
+.bar nav { display: flex; flex-wrap: wrap; gap: 0 1.2rem; margin-right: auto; }
+.bar nav a { color: var(--text); text-decoration: none; padding-block: .5rem; }
+.bar nav a:hover { color: var(--gold); text-decoration: underline; }
+.lang { border: 0; padding: 0; display: flex; gap: .25rem; }
+.lang label { padding: .4rem .75rem; border-radius: 99px; cursor: pointer; }
+.lang input { position: absolute; opacity: 0; }
+.lang input:checked + label { background: var(--ink); color: var(--paper); }
+.lang input:focus-visible + label { outline: 3px solid var(--p1); outline-offset: 2px; }
+.draft { background: var(--p4); color: var(--paper); }
+.draft a { color: inherit; display: block; padding-block: .6rem; }
+
+.open { padding-block: clamp(2.5rem, 8vw, 5.5rem) 2.5rem; }
+.event { color: var(--gold); font-weight: 600; }
+h1 { font-size: clamp(2.5rem, 7.5vw, 4.75rem); font-weight: 400; line-height: 1.05; letter-spacing: -.02em; margin-top: .4rem; }
+:lang(zh) h1, h1 :lang(zh) { letter-spacing: 0; line-height: 1.2; }
+.open .stand { font: 1.25rem/1.6 var(--serif); max-width: 40rem; margin-top: 1.4rem; }
+.sum { margin-top: 1.8rem; font: 1.35rem/1.45 var(--serif); color: var(--ink); }
+.sum a { color: inherit; }
+.sum .no { color: var(--p4); }
+.find { margin-top: 1.8rem; max-width: 34rem; }
+.find label { font-weight: 600; color: var(--ink); }
+.find input { width: 100%; margin-top: .4rem; font: inherit; font-size: 1.125rem; color: var(--ink); background: var(--card); border: 1px solid var(--soft); border-radius: 8px; padding: .75rem .9rem; }
+.find p { font-size: .9375rem; color: var(--soft); margin-top: .4rem; }
+.hits:not(:empty) { margin-top: .6rem; border-top: 1px solid var(--line); }
+.hits a { display: block; padding: .7rem .2rem; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.hits a:hover { background: var(--wash); }
+
+.open .wrap { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2.5rem 4rem; align-items: end; }
+.map ol { margin-top: .8rem; border-top: 1px solid var(--line); }
+.map li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0 .6rem; align-items: baseline; border-bottom: 1px solid var(--line); padding-block: .6rem .5rem; }
+.map .n { color: var(--c); font: 1.2rem var(--serif); }
+.map li > a { color: var(--ink); font: 1.125rem/1.3 var(--serif); text-decoration: none; padding-block: .15rem; }
+.map li > a:hover { text-decoration: underline; }
+.dots { display: flex; flex-wrap: wrap; grid-column: 2; margin-left: -4px; }
+.dots a { display: grid; place-items: center; width: 26px; height: 26px; }
+.dots a::before { content: ""; width: var(--d); height: var(--d); border-radius: 50%; background: var(--c); }
+.dots a.o::before { box-shadow: 0 0 0 2px var(--paper), 0 0 0 3.5px var(--c); }
+.dots a:hover::before { background: var(--ink); }
+
+.part { border-top: 1px solid var(--line); padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.beat { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 1rem 3rem; padding-block: 2.75rem; border-top: 1px solid var(--line); }
+.beat:first-of-type { border-top: 0; }
+.beat header { align-self: start; position: sticky; top: 5rem; }
+.beat .n { display: block; font: 3.25rem/1 var(--serif); color: var(--c); }
+.beat .phase { color: var(--c); font-weight: 600; font-size: .9375rem; }
+.ache { color: var(--soft); max-width: 40rem; }
+.take { font: 1.75rem/1.35 var(--serif); color: var(--ink); margin-top: .8rem; max-width: 40rem; text-wrap: pretty; }
+.said { margin-top: .8rem; font-size: .9375rem; }
+.said q { font-family: var(--serif); font-size: 1.0625rem; color: var(--ink); }
+.none { color: var(--p4); }
+.turn { margin-top: 1rem; max-width: 40rem; }
+.quoted { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .8rem 1.6rem; margin-top: 1.6rem; }
+.quoted a { display: block; color: inherit; text-decoration: none; border-top: 2px solid var(--c); padding-top: .6rem; }
+.quoted a:hover .own { text-decoration: underline; text-decoration-thickness: 1px; }
+.own { font: 1.125rem/1.5 var(--serif); color: var(--ink); }
+.gloss { font-size: .9375rem; color: var(--soft); margin-top: .25rem; }
+.who { font-size: .875rem; color: var(--soft); margin-top: .35rem; }
+.next { margin-top: 1.6rem; color: var(--soft); max-width: 40rem; }
+
+.bridge { margin-top: 3rem; }
+.arch { display: block; width: 100%; height: 3.5rem; color: var(--gold); margin-top: .6rem; }
+.span { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 1.5rem; }
+.shore > p:first-child { color: var(--gold); font-weight: 600; font-size: .9375rem; }
+.shore a { display: block; color: inherit; text-decoration: none; margin-top: .8rem; }
+.shore a:hover .own { text-decoration: underline; text-decoration-thickness: 1px; }
+.deck { background: var(--wash); border-radius: 10px; padding: 1.3rem 1.4rem; align-self: start; }
+.deck .big { font-size: 1.375rem; line-height: 1.4; margin-top: .3rem; }
+.deck p + p { margin-top: .8rem; }
+.verdict { font-weight: 600; color: var(--ink); }
+.Fell .verdict { color: var(--p4); }
+
+.group { margin-top: 2.5rem; }
+.group h3 { color: var(--c); }
+.voice { border-bottom: 1px solid var(--line); }
+.voice summary { cursor: pointer; padding: 1rem .2rem 1rem 1.6rem; position: relative; list-style: none; }
+.voice summary::-webkit-details-marker { display: none; }
+.voice summary::before { content: ""; position: absolute; left: .25rem; top: 1.65rem; width: .5rem; height: .5rem; border: solid var(--c); border-width: 0 2px 2px 0; transform: rotate(-45deg); }
+.voice[open] summary::before { transform: rotate(45deg); }
+.voice summary:hover { background: var(--wash); }
+.voice summary .own { display: block; max-width: 44rem; }
+.voice summary .who { display: block; }
+.letter { margin: 0 0 1.8rem 1.6rem; padding: 1.4rem 1.6rem 1.2rem; max-width: 44rem; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 0 10px 10px 0; }
+.letter .reply { font: 1.1875rem/1.65 var(--serif); color: var(--ink); margin-top: 1rem; white-space: pre-line; }
+.letter .reply + .reply { border-top: 1px solid var(--line); padding-top: 1rem; }
+.letter .did { font-size: .9375rem; }
+.letter footer { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin-top: 1.2rem; font-size: .9375rem; }
+.letter footer a, .letter footer button { padding-block: .4rem; }
+.letter button { background: none; border: 0; padding-inline: 0; color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+
+.end { display: grid; grid-template-columns: minmax(0, 25rem) minmax(0, 1fr); gap: 2.5rem 4rem; align-items: start; margin-top: 1.6rem; }
+.slip { background: var(--slip); color: var(--ink); font: 1rem/1.5 var(--mono); padding: 1.8rem 1.5rem 2.4rem; filter: drop-shadow(0 1px 1px rgb(0 0 0 / .18)) drop-shadow(0 6px 14px rgb(0 0 0 / .1)); position: relative; margin-bottom: 10px; }
+.slip::after { content: ""; position: absolute; inset: auto 0 -9px; height: 10px; background: linear-gradient(135deg, var(--slip) 7px, #0000 0) 0 0 / 14px 14px, linear-gradient(-135deg, var(--slip) 7px, #0000 0) 0 0 / 14px 14px; }
+.slip h3 { font: 600 1.05rem var(--mono); text-align: center; }
+.slip .when { text-align: center; font-size: .875rem; color: var(--soft); }
+.slip dl { margin-top: 1.1rem; padding-block: .9rem; border-block: 2px dashed var(--line); }
+.slip dl div { display: flex; align-items: baseline; gap: .5rem; padding-block: .15rem; }
+.slip dt { flex: 1; }
+.slip dd { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+.slip .total { font-size: 1.2rem; margin-top: .5rem; padding-top: .6rem; border-top: 1px solid var(--line); }
+.slip .total.no dd, .slip .bad { color: var(--p4); }
+.slip dl + .bad { margin-top: .8rem; }
+.slip .said-now { margin-top: 1rem; font-size: .9375rem; }
+.notes > * + h3 { margin-top: 1.8rem; }
+.notes p, .notes li { max-width: 40rem; margin-top: .4rem; }
+.close { font: 1.75rem/1.4 var(--serif); color: var(--ink); text-align: center; max-width: 34rem; margin: 0 auto; padding-block: clamp(3rem, 8vw, 5rem); text-wrap: balance; }
+.foot { border-top: 1px solid var(--line); padding-block: 1.6rem 3rem; font-size: .9375rem; color: var(--soft); }
+
+@media (max-width: 46rem) {
+  html { scroll-padding-top: 1rem; }
+  .bar { position: static; }
+  .open .wrap, .beat, .end, .span { grid-template-columns: minmax(0, 1fr); }
+  .beat header { position: static; }
+  .beat .n { font-size: 2.5rem; }
+  .take { font-size: 1.45rem; }
+  .arch { height: 2.2rem; }
+  .voice summary { padding-left: 1.4rem; }
+  .letter { margin-left: 0; padding-inline: 1.1rem; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media print {
+  :root { color-scheme: light; --paper: #fff; }
+  .bar, .find, .map, .letter footer, .skip { display: none; }
+  details::details-content { content-visibility: visible; block-size: auto; }
+  .beat header { position: static; }
+  .letter, .bridge, .slip { break-inside: avoid; }
+  body.one > :not(main), body.one main > :not(#replies), body.one #replies .wrap > :not(.group), body.one .group > :not(.voice.this), body.one .group:not(:has(.this)) { display: none; }
+}
+html:has(#lang0:checked) .t:not([data-l="0"]),html:has(#lang1:checked) .t:not([data-l="1"]){display:none}</style>
+</head>
+<body>
+<a class="skip" href="#talk"><span class="t" data-l="0" lang="en-GB">Skip to the talk</span><span class="t" data-l="1" lang="zh-TW">跳到談話</span></a>
+<div class="bar"><div class="wrap"><nav><a href="#talk"><span class="t" data-l="0" lang="en-GB">The talk</span><span class="t" data-l="1" lang="zh-TW">談話</span></a><a href="#bridges"><span class="t" data-l="0" lang="en-GB">The bridges</span><span class="t" data-l="1" lang="zh-TW">搭橋</span></a><a href="#replies"><span class="t" data-l="0" lang="en-GB">Every reply</span><span class="t" data-l="1" lang="zh-TW">每則回覆</span></a><a href="#receipt"><span class="t" data-l="0" lang="en-GB">The receipt</span><span class="t" data-l="1" lang="zh-TW">收據</span></a></nav><fieldset class="lang"><legend class="sr"><span class="t" data-l="0" lang="en-GB">Language</span><span class="t" data-l="1" lang="zh-TW">語言</span></legend><input type="radio" name="lang" id="lang0" value="en-GB" data-title="Can I get home? · Night bus hearing, Port Ellery (an invented example)" checked><label for="lang0" lang="en-GB">English</label><input type="radio" name="lang" id="lang1" value="zh-TW" data-title="我回得了家嗎？ · 埃勒里港夜間公車公聽會（虛構的示範）"><label for="lang1" lang="zh-TW">華文</label></fieldset></div></div>
+
+<div class="draft off" hidden><div class="wrap"><a href="#receipt"><span class="t" data-l="0" lang="en-GB">Counted again in your browser just now: not the same. Open:</span><span class="t" data-l="1" lang="zh-TW">剛才在你的瀏覽器裡重新數過：結果不同。有問題的是：</span> <span></span></a></div></div>
+<main>
+<header class="open"><div class="wrap"><div><p class="event"><span class="t" data-l="0" lang="en-GB">Night bus hearing, Port Ellery (an invented example)</span><span class="t" data-l="1" lang="zh-TW">埃勒里港夜間公車公聽會（虛構的示範）</span></p><h1><span class="t" data-l="0" lang="en-GB">Can I get home?</span><span class="t" data-l="1" lang="zh-TW">我回得了家嗎？</span></h1><p class="stand"><span class="t" data-l="0" lang="en-GB">12 questions in 4 languages came to a hearing that never took place. The town, its people and all figures are invented. The page is real: it is made from the files beside it.</span><span class="t" data-l="1" lang="zh-TW">12 則提問、4 種語言，來自一場從未舉行的公聽會。小鎮、人物和數字都是虛構的，這一頁則是真的，由旁邊的檔案做成。</span></p><p class="sum"><span class="t" data-l="0" lang="en-GB">This page has 12 questions, and 12 have a reply. </span><span class="t" data-l="1" lang="zh-TW">這一頁有 12 則提問，12 則有回覆。</span><a href="#receipt"><span class="t" data-l="0" lang="en-GB">Nobody is left behind.</span><span class="t" data-l="1" lang="zh-TW">無人被遺漏。</span></a></p>
+<form class="find" hidden role="search"><label for="find"><span class="t" data-l="0" lang="en-GB">Find your question</span><span class="t" data-l="1" lang="zh-TW">找你的提問</span></label><input id="find" type="search" autocomplete="off" spellcheck="false"><p><span class="t" data-l="0" lang="en-GB">Type a few words of it, or its code. Nothing you type leaves this page.</span><span class="t" data-l="1" lang="zh-TW">輸入提問中的幾個字，或代碼。你輸入的內容不會離開這一頁。</span></p><p id="none" role="status" hidden><span class="t" data-l="0" lang="en-GB">No question here has these words.</span><span class="t" data-l="1" lang="zh-TW">這裡沒有含這些字的提問。</span></p><ul class="hits" id="hits"></ul></form></div>
+<nav class="map"><ol><li style="--c:var(--p0)"><span class="n">1</span><a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a><span class="dots" aria-hidden="true"><a tabindex="-1" href="#q002" title="My shift at the hospital ends at one. How do I get home?" style="--d:20px"></a><a tabindex="-1" href="#q001" title="Will buses run after midnight?" style="--d:18px"></a><a tabindex="-1" href="#q006" title="¿Habrá alguien en la parada si tengo miedo de esperar sola?" class="o" style="--d:17px"></a><a tabindex="-1" href="#q004" title="夜班下班後，叫車一趟就花掉兩小時的工資。公車能不能開晚一點？" class="o" style="--d:16px"></a><a tabindex="-1" href="#q011" title="輪椅上得了夜間的公車嗎？" class="o" style="--d:15px"></a></span></li><li style="--c:var(--p0)"><span class="n">2</span><a href="#b2"><span class="t" data-l="0" lang="en-GB">A quiet street</span><span class="t" data-l="1" lang="zh-TW">安靜的街</span></a><span class="dots" aria-hidden="true"><a tabindex="-1" href="#q003" title="Why should my street have an engine under the bedroom window at two in the morning?" style="--d:17px"></a><a tabindex="-1" href="#q005" title="Can we have quiet buses, or none at all after eleven?" style="--d:15px"></a></span></li><li style="--c:var(--p1)"><span class="n">3</span><a href="#b3"><span class="t" data-l="0" lang="en-GB">Who carries it</span><span class="t" data-l="1" lang="zh-TW">誰來承擔</span></a><span class="dots" aria-hidden="true"><a tabindex="-1" href="#q008" title="What will it cost, and what gets cut to pay for it?" style="--d:18px"></a><a tabindex="-1" href="#q007" title="Who drives them? My father has driven nights for thirty years and he is tired." style="--d:16px"></a></span></li><li style="--c:var(--p1)"><span class="n">4</span><a href="#b4"><span class="t" data-l="0" lang="en-GB">Try it, then decide</span><span class="t" data-l="1" lang="zh-TW">先試，再決定</span></a><span class="dots" aria-hidden="true"><a tabindex="-1" href="#q010" title="Could we try it for three months before anybody decides for good?" style="--d:17px"></a><a tabindex="-1" href="#q012" title="Where will the results appear, and who reads them?" style="--d:14px"></a><a tabindex="-1" href="#q009" title="遅いバスが走れば、若い人が町に残ると思いますか。" class="o" style="--d:14px"></a></span></li></ol><p class="who"><span class="t" data-l="0" lang="en-GB">Every dot is one question. A larger dot had more votes. A ring marks another language.</span><span class="t" data-l="1" lang="zh-TW">每一點是一則提問。點愈大，附議愈多；有外圈的是用其他語言提出的。</span></p></nav></div></header>
+<section class="part" id="talk"><div class="wrap"><h2><span class="t" data-l="0" lang="en-GB">The talk</span><span class="t" data-l="1" lang="zh-TW">談話</span></h2><p class="lede"><span class="t" data-l="0" lang="en-GB">The questions, in the order in which one conversation can answer them.</span><span class="t" data-l="1" lang="zh-TW">把所有提問排成一場對話能依序回答的樣子。</span></p><article class="beat" id="b1" style="--c:var(--p0)"><header><span class="n">1</span><p class="phase"><span class="t" data-l="0" lang="en-GB">What people need</span><span class="t" data-l="1" lang="zh-TW">大家需要什麼</span></p><h3><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></h3></header><div><p class="ache"><span class="t" data-l="0" lang="en-GB">People who keep the town running at night cannot get home from it.</span><span class="t" data-l="1" lang="zh-TW">撐起小鎮夜晚的人，下了班卻回不了家。</span></p><p class="take"><span class="t" data-l="0" lang="en-GB">Whoever works for this town at one in the morning should not pay two hours of wages to get home.</span><span class="t" data-l="1" lang="zh-TW">凌晨一點還在為小鎮工作的人，不該花掉兩小時的工資才回得了家。</span></p><p class="said"><q lang="en">People who keep the town running at night must be able to get home.</q> <span class="t" data-l="0" lang="en-GB">Said before in <a href="https://example.org/port-ellery/minutes/2027-02-03">Council minutes, 3 February 2027</a>. </span><span class="t" data-l="1" lang="zh-TW">出處：<a href="https://example.org/port-ellery/minutes/2027-02-03">Council minutes, 3 February 2027</a>。</span></p><p class="turn"><span class="t" data-l="0" lang="en-GB">A night bus is part of the hospital, the bakery and the port.</span><span class="t" data-l="1" lang="zh-TW">夜間公車是醫院、麵包店和港口的一部分。</span></p><div class="quoted"><a href="#q002"><span class="own" lang="en">My shift at the hospital ends at one. How do I get home?</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">我在醫院的班到凌晨一點結束，要怎麼回家？</span></span><span class="who"><span class="code">EN-002</span> · <span class="t" data-l="0" lang="en-GB">22 votes</span><span class="t" data-l="1" lang="zh-TW">22 人附議</span></span></a><a href="#q006"><span class="own" lang="es">¿Habrá alguien en la parada si tengo miedo de esperar sola?</span><span style="display:block" class="gloss"><span class="t" data-l="0" lang="en-GB">Will somebody be at the stop if I am afraid to wait there alone?</span><span class="t" data-l="1" lang="zh-TW">如果我不敢一個人等車，站牌那裡會有人嗎？</span></span><span class="who"><span class="code">ES-006</span> · Rosa · <span class="t" data-l="0" lang="en-GB">13 votes</span><span class="t" data-l="1" lang="zh-TW">13 人附議</span></span></a></div><p class="next"><span class="t" data-l="0" lang="en-GB">But the road they ride home on passes somebody’s bedroom.</span><span class="t" data-l="1" lang="zh-TW">只是，他們回家的路會經過別人的臥室。</span></p></div></article><article class="beat" id="b2" style="--c:var(--p0)"><header><span class="n">2</span><p class="phase"><span class="t" data-l="0" lang="en-GB">What people need</span><span class="t" data-l="1" lang="zh-TW">大家需要什麼</span></p><h3><span class="t" data-l="0" lang="en-GB">A quiet street</span><span class="t" data-l="1" lang="zh-TW">安靜的街</span></h3></header><div><p class="ache"><span class="t" data-l="0" lang="en-GB">People on the main road want to sleep, and they have heard promises before.</span><span class="t" data-l="1" lang="zh-TW">住在幹道旁的人想好好睡覺，而且他們聽過太多承諾。</span></p><p class="take"><span class="t" data-l="0" lang="en-GB">A late bus may pass, but it may not wake the street.</span><span class="t" data-l="1" lang="zh-TW">夜間公車可以經過，但不可以吵醒整條街。</span></p><p class="said"><q lang="en">We will not put a diesel engine under anybody’s window.</q> <span class="t" data-l="0" lang="en-GB">Said before in <a href="https://example.org/port-ellery/minutes/2027-02-17">Council minutes, 17 February 2027</a>. </span><span class="t" data-l="1" lang="zh-TW">出處：<a href="https://example.org/port-ellery/minutes/2027-02-17">Council minutes, 17 February 2027</a>。</span></p><p class="turn"><span class="t" data-l="0" lang="en-GB">Quiet can be measured, so we will measure it.</span><span class="t" data-l="1" lang="zh-TW">安不安靜可以量，所以我們會量。</span></p><div class="quoted"><a href="#q003"><span class="own" lang="en">Why should my street have an engine under the bedroom window at two in the morning?</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">凌晨兩點，為什麼我家臥室的窗下要有引擎聲？</span></span><span class="who"><span class="code">EN-003</span> · Tom · <span class="t" data-l="0" lang="en-GB">11 votes</span><span class="t" data-l="1" lang="zh-TW">11 人附議</span></span></a></div><p class="next"><span class="t" data-l="0" lang="en-GB">A quiet bus still needs somebody to drive it.</span><span class="t" data-l="1" lang="zh-TW">車再安靜，也要有人來開。</span></p></div></article><article class="beat" id="b3" style="--c:var(--p1)"><header><span class="n">3</span><p class="phase"><span class="t" data-l="0" lang="en-GB">What it takes</span><span class="t" data-l="1" lang="zh-TW">要付出什麼</span></p><h3><span class="t" data-l="0" lang="en-GB">Who carries it</span><span class="t" data-l="1" lang="zh-TW">誰來承擔</span></h3></header><div><p class="ache"><span class="t" data-l="0" lang="en-GB">Somebody pays for every late bus, in money or in sleep.</span><span class="t" data-l="1" lang="zh-TW">每一班晚開的車都有人付出代價，不是錢，就是睡眠。</span></p><p class="take"><span class="t" data-l="0" lang="en-GB">A night bus is only as safe as its driver is rested.</span><span class="t" data-l="1" lang="zh-TW">司機睡得夠，夜間公車才安全。</span></p><p class="said none"><span class="t" data-l="0" lang="en-GB">This line has no public source yet.</span><span class="t" data-l="1" lang="zh-TW">這句話還沒有公開出處。</span></p><p class="turn"><span class="t" data-l="0" lang="en-GB">So the price and the hours are on the table before anybody votes.</span><span class="t" data-l="1" lang="zh-TW">所以表決之前，價錢和工時都要攤開來看。</span></p><div class="quoted"><a href="#q008"><span class="own" lang="en">What will it cost, and what gets cut to pay for it?</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">這要花多少錢？為了付這筆錢會刪掉什麼？</span></span><span class="who"><span class="code">EN-008</span> · <span class="t" data-l="0" lang="en-GB">16 votes</span><span class="t" data-l="1" lang="zh-TW">16 人附議</span></span></a><a href="#q007"><span class="own" lang="en">Who drives them? My father has driven nights for thirty years and he is tired.</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">誰來開車？我父親開了三十年夜班，他累了。</span></span><span class="who"><span class="code">EN-007</span> · <span class="t" data-l="0" lang="en-GB">10 votes</span><span class="t" data-l="1" lang="zh-TW">10 人附議</span></span></a></div><p class="next"><span class="t" data-l="0" lang="en-GB">That is much to ask for good, and less to ask for three months.</span><span class="t" data-l="1" lang="zh-TW">要人永遠接受太多，先試三個月就容易一些。</span></p></div></article><article class="beat" id="b4" style="--c:var(--p1)"><header><span class="n">4</span><p class="phase"><span class="t" data-l="0" lang="en-GB">What it takes</span><span class="t" data-l="1" lang="zh-TW">要付出什麼</span></p><h3><span class="t" data-l="0" lang="en-GB">Try it, then decide</span><span class="t" data-l="1" lang="zh-TW">先試，再決定</span></h3></header><div><p class="ache"><span class="t" data-l="0" lang="en-GB">Nobody wants to be stuck with a mistake.</span><span class="t" data-l="1" lang="zh-TW">沒有人想被一個錯誤綁住。</span></p><p class="take"><span class="t" data-l="0" lang="en-GB">Let us try it for three months, count what happens and then decide.</span><span class="t" data-l="1" lang="zh-TW">先試三個月，數一數發生了什麼，再做決定。</span></p><p class="said"><q lang="en">A trial with a date on which we decide.</q> <span class="t" data-l="0" lang="en-GB">Said before in <a href="https://example.org/port-ellery/minutes/2027-03-03">Council minutes, 3 March 2027</a>. </span><span class="t" data-l="1" lang="zh-TW">出處：<a href="https://example.org/port-ellery/minutes/2027-03-03">Council minutes, 3 March 2027</a>。</span></p><p class="turn"><span class="t" data-l="0" lang="en-GB">The day of the decision is set before the first bus leaves.</span><span class="t" data-l="1" lang="zh-TW">第一班車開出之前，就定好做決定的日子。</span></p><div class="quoted"><a href="#q010"><span class="own" lang="en">Could we try it for three months before anybody decides for good?</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">在永久決定之前，能不能先試三個月？</span></span><span class="who"><span class="code">EN-010</span> · Jo · <span class="t" data-l="0" lang="en-GB">12 votes</span><span class="t" data-l="1" lang="zh-TW">12 人附議</span></span></a><a href="#q009"><span class="own" lang="ja">遅いバスが走れば、若い人が町に残ると思いますか。</span><span style="display:block" class="gloss"><span class="t" data-l="0" lang="en-GB">Do you think young people will stay in the town if the buses run late?</span><span class="t" data-l="1" lang="zh-TW">如果公車開得晚，你認為年輕人會留在鎮上嗎？</span></span><span class="who"><span class="code">JA-009</span> · <span class="t" data-l="0" lang="en-GB">4 votes</span><span class="t" data-l="1" lang="zh-TW">4 人附議</span></span></a></div></div></article></div></section>
+<section class="part" id="bridges"><div class="wrap"><h2><span class="t" data-l="0" lang="en-GB">The bridges</span><span class="t" data-l="1" lang="zh-TW">搭橋</span></h2><p class="lede"><span class="t" data-l="0" lang="en-GB">Where questions pull apart, one sentence is offered to both sides. It becomes uncommon ground only when people on each side agree with it.</span><span class="t" data-l="1" lang="zh-TW">提問方向相反時，向兩邊提出同一句話。兩邊都有人同意，才稱得上罕見共識。</span></p><article class="bridge Uncommon"><h3><span class="t" data-l="0" lang="en-GB">Later buses, or quiet nights</span><span class="t" data-l="1" lang="zh-TW">公車開晚一點，還是夜裡安靜一點</span></h3><svg class="arch" viewBox="0 0 100 40" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M1 39 Q50 -30 99 39" vector-effect="non-scaling-stroke"/></svg><div class="span"><div class="shore"><p><span class="t" data-l="0" lang="en-GB">One side</span><span class="t" data-l="1" lang="zh-TW">這一邊</span></p><a href="#q001"><span class="own" lang="en">Will buses run after midnight?</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">午夜之後還有公車嗎？</span></span><span class="who"><span class="code">EN-001</span> · Ada · <span class="t" data-l="0" lang="en-GB">14 votes</span><span class="t" data-l="1" lang="zh-TW">14 人附議</span></span></a><a href="#q004"><span class="own" lang="zh">夜班下班後，叫車一趟就花掉兩小時的工資。公車能不能開晚一點？</span><span style="display:block" class="gloss"><span class="t" data-l="0" lang="en-GB">After a night shift, one taxi ride costs two hours of wages. Could the buses run later?</span></span><span class="who"><span class="code">ZH-004</span> · <span class="t" data-l="0" lang="en-GB">9 votes</span><span class="t" data-l="1" lang="zh-TW">9 人附議</span></span></a></div><div class="deck"><p><span class="t" data-l="0" lang="en-GB">Offered to both</span><span class="t" data-l="1" lang="zh-TW">向兩邊提出</span></p><p class="big"><span class="t" data-l="0" lang="en-GB">Let electric buses run until two on the main road, and keep the side streets free of them.</span><span class="t" data-l="1" lang="zh-TW">電動公車可以在幹道上開到凌晨兩點，但不進巷弄。</span></p><p class="verdict"><span class="t" data-l="0" lang="en-GB">Uncommon ground: 7 of 9 on one side and 5 of 6 on the other agree.</span><span class="t" data-l="1" lang="zh-TW">罕見共識：這一邊 9 人中有 7 人、另一邊 6 人中有 5 人同意。</span></p><p class="who"><span class="t" data-l="0" lang="en-GB">Asked on 18 March 2027.</span><span class="t" data-l="1" lang="zh-TW">2027年3月18日請大家表態。</span></p><p class="who"><span class="t" data-l="0" lang="en-GB">Answered in <a href="#b2"><span class="t" data-l="0" lang="en-GB">A quiet street</span><span class="t" data-l="1" lang="zh-TW">安靜的街</span></a>.</span><span class="t" data-l="1" lang="zh-TW">在「<a href="#b2"><span class="t" data-l="0" lang="en-GB">A quiet street</span><span class="t" data-l="1" lang="zh-TW">安靜的街</span></a>」這一段回答。</span></p></div><div class="shore"><p><span class="t" data-l="0" lang="en-GB">The other side</span><span class="t" data-l="1" lang="zh-TW">另一邊</span></p><a href="#q003"><span class="own" lang="en">Why should my street have an engine under the bedroom window at two in the morning?</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">凌晨兩點，為什麼我家臥室的窗下要有引擎聲？</span></span><span class="who"><span class="code">EN-003</span> · Tom · <span class="t" data-l="0" lang="en-GB">11 votes</span><span class="t" data-l="1" lang="zh-TW">11 人附議</span></span></a><a href="#q005"><span class="own" lang="en">Can we have quiet buses, or none at all after eleven?</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">十一點以後，公車能不能安靜一點，或乾脆不要開？</span></span><span class="who"><span class="code">EN-005</span> · <span class="t" data-l="0" lang="en-GB">7 votes</span><span class="t" data-l="1" lang="zh-TW">7 人附議</span></span></a></div></div></article><article class="bridge Offered"><h3><span class="t" data-l="0" lang="en-GB">More buses at night, or fewer tired drivers</span><span class="t" data-l="1" lang="zh-TW">夜裡多幾班車，還是少幾個疲倦的司機</span></h3><svg class="arch" viewBox="0 0 100 40" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M1 39 Q50 -30 99 39" stroke-dasharray="5 6" vector-effect="non-scaling-stroke"/></svg><div class="span"><div class="shore"><p><span class="t" data-l="0" lang="en-GB">One side</span><span class="t" data-l="1" lang="zh-TW">這一邊</span></p><a href="#q002"><span class="own" lang="en">My shift at the hospital ends at one. How do I get home?</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">我在醫院的班到凌晨一點結束，要怎麼回家？</span></span><span class="who"><span class="code">EN-002</span> · <span class="t" data-l="0" lang="en-GB">22 votes</span><span class="t" data-l="1" lang="zh-TW">22 人附議</span></span></a></div><div class="deck"><p><span class="t" data-l="0" lang="en-GB">Offered to both</span><span class="t" data-l="1" lang="zh-TW">向兩邊提出</span></p><p class="big"><span class="t" data-l="0" lang="en-GB">No driver works more than two nights in a row, and nights are paid better.</span><span class="t" data-l="1" lang="zh-TW">司機不連續上超過兩個夜班，夜班的薪資也要更高。</span></p><p class="verdict"><span class="t" data-l="0" lang="en-GB">Nobody has been asked yet whether it holds.</span><span class="t" data-l="1" lang="zh-TW">還沒有請任何人表態。</span></p><p><span class="t" data-l="0" lang="en-GB">The drivers have not been asked yet.</span><span class="t" data-l="1" lang="zh-TW">還沒有問過司機。</span></p><p class="who"><span class="t" data-l="0" lang="en-GB">Answered in <a href="#b3"><span class="t" data-l="0" lang="en-GB">Who carries it</span><span class="t" data-l="1" lang="zh-TW">誰來承擔</span></a>.</span><span class="t" data-l="1" lang="zh-TW">在「<a href="#b3"><span class="t" data-l="0" lang="en-GB">Who carries it</span><span class="t" data-l="1" lang="zh-TW">誰來承擔</span></a>」這一段回答。</span></p></div><div class="shore"><p><span class="t" data-l="0" lang="en-GB">The other side</span><span class="t" data-l="1" lang="zh-TW">另一邊</span></p><a href="#q007"><span class="own" lang="en">Who drives them? My father has driven nights for thirty years and he is tired.</span><span style="display:block" class="gloss"><span class="t" data-l="1" lang="zh-TW">誰來開車？我父親開了三十年夜班，他累了。</span></span><span class="who"><span class="code">EN-007</span> · <span class="t" data-l="0" lang="en-GB">10 votes</span><span class="t" data-l="1" lang="zh-TW">10 人附議</span></span></a></div></div></article></div></section>
+<section class="part" id="replies"><div class="wrap"><h2><span class="t" data-l="0" lang="en-GB">Every reply</span><span class="t" data-l="1" lang="zh-TW">每則回覆</span></h2><p class="lede"><span class="t" data-l="0" lang="en-GB">Each question in the words of the person who asked it, and the reply it got.</span><span class="t" data-l="1" lang="zh-TW">每則提問都保留提問人的原話，後面是它得到的回覆。</span></p><section class="group" style="--c:var(--p0)"><h3><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></h3><details class="voice" id="q001"><summary><span class="own" lang="en">Will buses run after midnight?</span><span class="who"><span class="code">EN-001</span> · Ada · <span class="t" data-l="0" lang="en-GB">14 votes</span><span class="t" data-l="1" lang="zh-TW">14 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="1" lang="zh-TW">午夜之後還有公車嗎？</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">It stands on one side of a bridge. </span><span class="t" data-l="1" lang="zh-TW">它站在一座橋的其中一邊。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q001">If the trial goes ahead, yes, Ada: the last bus on the main road would leave at two. On the other side of the same road people asked for their sleep, so the answer has a condition. After midnight only electric buses run, and they stay off the side streets.</div><div class="t" data-l="1" lang="zh-TW">Ada，試辦通過的話，會的：幹道的末班車改到凌晨兩點。同一條路上也有人想好好睡覺，所以答案附帶條件：午夜之後只跑電動公車，而且不進巷弄。</div></div><footer><a href="mailto:hearing@example.org?subject=EN-001"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details><details class="voice" id="q002"><summary><span class="own" lang="en">My shift at the hospital ends at one. How do I get home?</span><span class="who"><span class="code">EN-002</span> · <span class="t" data-l="0" lang="en-GB">22 votes</span><span class="t" data-l="1" lang="zh-TW">22 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="1" lang="zh-TW">我在醫院的班到凌晨一點結束，要怎麼回家？</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">A part of the talk was built on this question. </span><span class="t" data-l="1" lang="zh-TW">談話中有一段由這則提問而起。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q002">You finish at one, and the last bus left at eleven. The evening began with your question, because a hospital cannot run on people who cannot get home. During the trial a bus stops at the east gate at ten past one. If your ward lets you go later than that, tell us and we will move it.</div><div class="t" data-l="1" lang="zh-TW">你一點下班，末班車十一點就開走了。那天晚上從你的提問談起，因為醫院不能靠回不了家的人撐著。試辦期間，一點十分會有一班車停在東側門。如果你們病房更晚才放人，請告訴我們，我們會調整時間。</div></div><footer><a href="mailto:hearing@example.org?subject=EN-002"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details><details class="voice" id="q004"><summary><span class="own" lang="zh">夜班下班後，叫車一趟就花掉兩小時的工資。公車能不能開晚一點？</span><span class="who"><span class="code">ZH-004</span> · <span class="t" data-l="0" lang="en-GB">9 votes</span><span class="t" data-l="1" lang="zh-TW">9 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="0" lang="en-GB">After a night shift, one taxi ride costs two hours of wages. Could the buses run later?</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">It stands on one side of a bridge. </span><span class="t" data-l="1" lang="zh-TW">它站在一座橋的其中一邊。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q004">Two hours of wages for one ride home: that sentence of yours was read aloud at the hearing. The night bus costs what the day bus costs. People on the main road want to sleep and you want to get home, and both can be done if the bus is quiet.</div><div class="t" data-l="1" lang="zh-TW">叫車一趟就花掉兩小時的工資，你這句話在會上被唸了出來。夜間公車的票價和白天一樣。住在幹道旁的人想睡覺，你想回家；只要車子夠安靜，兩件事都做得到。</div></div><footer><a href="mailto:hearing@example.org?subject=ZH-004"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details><details class="voice" id="q006"><summary><span class="own" lang="es">¿Habrá alguien en la parada si tengo miedo de esperar sola?</span><span class="who"><span class="code">ES-006</span> · Rosa · <span class="t" data-l="0" lang="en-GB">13 votes</span><span class="t" data-l="1" lang="zh-TW">13 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="0" lang="en-GB">Will somebody be at the stop if I am afraid to wait there alone?</span><span class="t" data-l="1" lang="zh-TW">如果我不敢一個人等車，站牌那裡會有人嗎？</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">One of 5 in this part of the talk. </span><span class="t" data-l="1" lang="zh-TW">這一段共有 5 則提問，這是其中之一。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>」這一段。</span></p><div class="reply" lang="es">Sí, Rosa. En las cuatro paradas con más gente habrá una persona del ayuntamiento hasta que salga el último autobús, y a partir de las once el conductor podrá dejarte bajar entre dos paradas. Quien tiene miedo de esperar sola acaba quedándose en casa. Por eso está en el plan y no en la letra pequeña.</div><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q006">Yes, Rosa. At the four busiest stops somebody from the town will wait until the last bus has gone, and after eleven the driver may let you out between two stops. Whoever is afraid to wait alone ends up staying at home. So this stands in the plan and not in the small print.</div><div class="t" data-l="1" lang="zh-TW">Rosa，會的。四個最多人的站牌，鎮公所會派人待到末班車開走；十一點後，你可以請司機在兩站之間讓你下車。不敢一個人等車，最後就只好不出門，所以這件事寫在計畫裡，不是寫在附註裡。</div></div><footer><a href="mailto:hearing@example.org?subject=ES-006"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details><details class="voice" id="q011"><summary><span class="own" lang="zh">輪椅上得了夜間的公車嗎？</span><span class="who"><span class="code">ZH-011</span> · <span class="t" data-l="0" lang="en-GB">6 votes</span><span class="t" data-l="1" lang="zh-TW">6 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="0" lang="en-GB">Can a wheelchair get onto the night buses?</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">Nobody else asked this. </span><span class="t" data-l="1" lang="zh-TW">只有這則提問談到這一點。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b1"><span class="t" data-l="0" lang="en-GB">Getting home</span><span class="t" data-l="1" lang="zh-TW">回家</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q011">It can. All four night buses have a ramp and a place for a wheelchair. The kerb at the east gate is too high, though, and we had missed that until you asked. It will be lowered before the first bus leaves.</div><div class="t" data-l="1" lang="zh-TW">可以。四輛夜間公車都有斜坡板和輪椅位。不過東側門的路緣太高，你問了我們才發現。第一班車開出之前會先把它降低。</div></div><footer><a href="mailto:hearing@example.org?subject=ZH-011"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details></section><section class="group" style="--c:var(--p0)"><h3><span class="t" data-l="0" lang="en-GB">A quiet street</span><span class="t" data-l="1" lang="zh-TW">安靜的街</span></h3><details class="voice" id="q003"><summary><span class="own" lang="en">Why should my street have an engine under the bedroom window at two in the morning?</span><span class="who"><span class="code">EN-003</span> · Tom · <span class="t" data-l="0" lang="en-GB">11 votes</span><span class="t" data-l="1" lang="zh-TW">11 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="1" lang="zh-TW">凌晨兩點，為什麼我家臥室的窗下要有引擎聲？</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">A part of the talk was built on this question. </span><span class="t" data-l="1" lang="zh-TW">談話中有一段由這則提問而起。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b2"><span class="t" data-l="0" lang="en-GB">A quiet street</span><span class="t" data-l="1" lang="zh-TW">安靜的街</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b2"><span class="t" data-l="0" lang="en-GB">A quiet street</span><span class="t" data-l="1" lang="zh-TW">安靜的街</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q003">It should not, Tom. What stood under your window was a diesel engine, and none of those runs after eleven in this plan. The electric buses stay on the main road, and a meter on your street will count the noise for three months. If they still wake you, the figures will say so, and so can you.</div><div class="t" data-l="1" lang="zh-TW">Tom，不應該。停在你窗下的是柴油引擎，而這個方案在十一點後不跑柴油車。電動公車只走幹道，你那條街會裝噪音計，連續量三個月。如果還是吵醒你，數字會說話，你也可以說話。</div></div><footer><a href="mailto:hearing@example.org?subject=EN-003"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details><details class="voice" id="q005"><summary><span class="own" lang="en">Can we have quiet buses, or none at all after eleven?</span><span class="who"><span class="code">EN-005</span> · <span class="t" data-l="0" lang="en-GB">7 votes</span><span class="t" data-l="1" lang="zh-TW">7 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="1" lang="zh-TW">十一點以後，公車能不能安靜一點，或乾脆不要開？</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">It stands on one side of a bridge. </span><span class="t" data-l="1" lang="zh-TW">它站在一座橋的其中一邊。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b2"><span class="t" data-l="0" lang="en-GB">A quiet street</span><span class="t" data-l="1" lang="zh-TW">安靜的街</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b2"><span class="t" data-l="0" lang="en-GB">A quiet street</span><span class="t" data-l="1" lang="zh-TW">安靜的街</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q005">You gave us two choices, quiet buses or none, and we took the first. After eleven only electric buses run, at thirty kilometres an hour, and they do not turn into the side streets. If they cannot keep that promise, your second choice is still open after three months.</div><div class="t" data-l="1" lang="zh-TW">你給了兩個選項：安靜的公車，或是乾脆不要。我們選了第一個。十一點後只跑電動公車，時速三十公里，不進巷弄。如果做不到，三個月後你的第二個選項仍然有效。</div></div><footer><a href="mailto:hearing@example.org?subject=EN-005"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details></section><section class="group" style="--c:var(--p1)"><h3><span class="t" data-l="0" lang="en-GB">Who carries it</span><span class="t" data-l="1" lang="zh-TW">誰來承擔</span></h3><details class="voice" id="q007"><summary><span class="own" lang="en">Who drives them? My father has driven nights for thirty years and he is tired.</span><span class="who"><span class="code">EN-007</span> · <span class="t" data-l="0" lang="en-GB">10 votes</span><span class="t" data-l="1" lang="zh-TW">10 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="1" lang="zh-TW">誰來開車？我父親開了三十年夜班，他累了。</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">It stands on one side of a bridge. </span><span class="t" data-l="1" lang="zh-TW">它站在一座橋的其中一邊。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b3"><span class="t" data-l="0" lang="en-GB">Who carries it</span><span class="t" data-l="1" lang="zh-TW">誰來承擔</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b3"><span class="t" data-l="0" lang="en-GB">Who carries it</span><span class="t" data-l="1" lang="zh-TW">誰來承擔</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q007">Thirty years of nights is a long time, and your father should not carry this plan as well. No driver will work more than two nights in a row, and nights will be paid better. We have not asked the drivers yet whether that is enough. We would like to ask him first.</div><div class="t" data-l="1" lang="zh-TW">三十年的夜班很長，不該再把這個計畫壓在你父親身上。司機不會連續上超過兩個夜班，夜班的薪資也會更高。這樣夠不夠，我們還沒有問過司機，希望第一個就問他。</div></div><footer><a href="mailto:hearing@example.org?subject=EN-007"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details><details class="voice" id="q008"><summary><span class="own" lang="en">What will it cost, and what gets cut to pay for it?</span><span class="who"><span class="code">EN-008</span> · <span class="t" data-l="0" lang="en-GB">16 votes</span><span class="t" data-l="1" lang="zh-TW">16 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="1" lang="zh-TW">這要花多少錢？為了付這筆錢會刪掉什麼？</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">A part of the talk was built on this question. </span><span class="t" data-l="1" lang="zh-TW">談話中有一段由這則提問而起。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b3"><span class="t" data-l="0" lang="en-GB">Who carries it</span><span class="t" data-l="1" lang="zh-TW">誰來承擔</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b3"><span class="t" data-l="0" lang="en-GB">Who carries it</span><span class="t" data-l="1" lang="zh-TW">誰來承擔</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q008">Three months cost 84,000, and nothing is cut for them. The money comes from the parking fund, which had 110,000 left last year. That pays for a trial and not for good. If the buses stay, they need a line of their own in the budget, and before the vote you will see what stands against it.</div><div class="t" data-l="1" lang="zh-TW">三個月要八萬四千元，不必為此刪減別的項目。經費來自停車基金，去年還剩十一萬元。這筆錢夠試辦，不夠長期經營。如果公車要留下來，預算裡就得有自己的一項；表決之前，你會看到它和什麼相衝突。</div></div><footer><a href="mailto:hearing@example.org?subject=EN-008"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details></section><section class="group" style="--c:var(--p1)"><h3><span class="t" data-l="0" lang="en-GB">Try it, then decide</span><span class="t" data-l="1" lang="zh-TW">先試，再決定</span></h3><details class="voice" id="q009"><summary><span class="own" lang="ja">遅いバスが走れば、若い人が町に残ると思いますか。</span><span class="who"><span class="code">JA-009</span> · <span class="t" data-l="0" lang="en-GB">4 votes</span><span class="t" data-l="1" lang="zh-TW">4 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="0" lang="en-GB">Do you think young people will stay in the town if the buses run late?</span><span class="t" data-l="1" lang="zh-TW">如果公車開得晚，你認為年輕人會留在鎮上嗎？</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">Nobody else asked this. </span><span class="t" data-l="1" lang="zh-TW">只有這則提問談到這一點。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b4"><span class="t" data-l="0" lang="en-GB">Try it, then decide</span><span class="t" data-l="1" lang="zh-TW">先試，再決定</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b4"><span class="t" data-l="0" lang="en-GB">Try it, then decide</span><span class="t" data-l="1" lang="zh-TW">先試，再決定</span></a>」這一段。</span></p><div class="reply" lang="ja">分かりません。この点を尋ねたのはあなただけで、まだ数字もありません。試行期間中に三十歳未満の乗客に行き先を尋ね、その答えをほかの結果と一緒に公表します。</div><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q009">We do not know. You alone asked whether late buses keep young people here, and there are no figures yet. During the trial we will ask passengers under thirty where they are going, and publish what they say with the other results.</div><div class="t" data-l="1" lang="zh-TW">我們不知道。公車開得晚能不能留住年輕人，只有你問到，目前也沒有數字。試辦期間，我們會問三十歲以下的乘客要去哪裡，再把他們的回答和其他結果一起公布。</div></div><footer><a href="mailto:hearing@example.org?subject=JA-009"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details><details class="voice" id="q010"><summary><span class="own" lang="en">Could we try it for three months before anybody decides for good?</span><span class="who"><span class="code">EN-010</span> · Jo · <span class="t" data-l="0" lang="en-GB">12 votes</span><span class="t" data-l="1" lang="zh-TW">12 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="1" lang="zh-TW">在永久決定之前，能不能先試三個月？</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">A part of the talk was built on this question. </span><span class="t" data-l="1" lang="zh-TW">談話中有一段由這則提問而起。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b4"><span class="t" data-l="0" lang="en-GB">Try it, then decide</span><span class="t" data-l="1" lang="zh-TW">先試，再決定</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b4"><span class="t" data-l="0" lang="en-GB">Try it, then decide</span><span class="t" data-l="1" lang="zh-TW">先試，再決定</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q010">We can, Jo, and your three months became the plan: from 1 April to 30 June, with the day of the decision set before the first bus leaves. A trial is honest only if it can fail. So we have written down beforehand what would make us stop.</div><div class="t" data-l="1" lang="zh-TW">Jo，可以，你說的三個月就成了這個方案：四月一日到六月三十日，第一班車開出之前先定好做決定的日子。試辦要誠實，就得允許失敗，所以我們事先寫下了哪些情形會讓我們喊停。</div></div><footer><a href="mailto:hearing@example.org?subject=EN-010"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details><details class="voice" id="q012"><summary><span class="own" lang="en">Where will the results appear, and who reads them?</span><span class="who"><span class="code">EN-012</span> · <span class="t" data-l="0" lang="en-GB">5 votes</span><span class="t" data-l="1" lang="zh-TW">5 人附議</span></span></summary><div class="letter"><p class="gloss"><span class="t" data-l="1" lang="zh-TW">結果會公布在哪裡？誰會讀？</span></p><p class="did"><span class="t" data-l="0" lang="en-GB">One of 3 in this part of the talk. </span><span class="t" data-l="1" lang="zh-TW">這一段共有 3 則提問，這是其中之一。</span><span class="t" data-l="0" lang="en-GB">We placed it under <a href="#b4"><span class="t" data-l="0" lang="en-GB">Try it, then decide</span><span class="t" data-l="1" lang="zh-TW">先試，再決定</span></a>.</span><span class="t" data-l="1" lang="zh-TW">我們把它放在「<a href="#b4"><span class="t" data-l="0" lang="en-GB">Try it, then decide</span><span class="t" data-l="1" lang="zh-TW">先試，再決定</span></a>」這一段。</span></p><div class="reply"><div class="t" data-l="0" lang="en-GB" data-to="q012">On this page on the first Monday of every month, and on paper in the library. The council reads the results on 5 July, and you may sit in. The names of its nine members stand under the agenda, so you can ask each of them what they made of the figures.</div><div class="t" data-l="1" lang="zh-TW">每個月第一個星期一公布在這一頁，圖書館也有紙本。議會在七月五日讀這些結果，開放旁聽。九位議員的名字列在議程底下，你可以逐一問他們怎麼看這些數字。</div></div><footer><a href="mailto:hearing@example.org?subject=EN-012"><span class="t" data-l="0" lang="en-GB">Not what you meant, or want it gone? Tell us.</span><span class="t" data-l="1" lang="zh-TW">不是你的意思，或想撤下？請告訴我們。</span></a><button type="button" data-print hidden><span class="t" data-l="0" lang="en-GB">Print this one</span><span class="t" data-l="1" lang="zh-TW">列印這一則</span></button></footer></div></details></section></div></section>
+<section class="part" id="receipt"><div class="wrap"><h2><span class="t" data-l="0" lang="en-GB">The receipt</span><span class="t" data-l="1" lang="zh-TW">收據</span></h2><div class="end"><div class="slip" id="slip" data-asked="q001 q002 q003 q004 q005 q006 q007 q008 q009 q010 q011 q012" data-open="/////"><h3><span class="t" data-l="0" lang="en-GB">Can I get home?</span><span class="t" data-l="1" lang="zh-TW">我回得了家嗎？</span></h3><p class="when"><span class="t" data-l="0" lang="en-GB">20 March 2027</span><span class="t" data-l="1" lang="zh-TW">2027年3月20日</span></p><dl><div><dt><span class="t" data-l="0" lang="en-GB">Questions asked</span><span class="t" data-l="1" lang="zh-TW">收到的提問</span></dt><dd>14</dd></div><div><dt><span class="t" data-l="0" lang="en-GB">Taken back by the asker</span><span class="t" data-l="1" lang="zh-TW">提問人撤回</span></dt><dd>1</dd></div><div><dt><span class="t" data-l="0" lang="en-GB">Held back</span><span class="t" data-l="1" lang="zh-TW">未公開</span></dt><dd>1</dd></div><div><dt><span class="t" data-l="0" lang="en-GB">On this page</span><span class="t" data-l="1" lang="zh-TW">在這一頁</span></dt><dd>12</dd></div><div><dt><span class="t" data-l="0" lang="en-GB">With a place in the talk</span><span class="t" data-l="1" lang="zh-TW">在談話中有位置</span></dt><dd>12</dd></div><div><dt><span class="t" data-l="0" lang="en-GB">With a reply</span><span class="t" data-l="1" lang="zh-TW">有回覆</span></dt><dd>12</dd></div><div><dt><span class="t" data-l="0" lang="en-GB">Answers with a source</span><span class="t" data-l="1" lang="zh-TW">有出處的回答</span></dt><dd>3 / 4</dd></div><div><dt><span class="t" data-l="0" lang="en-GB">Bridges both sides agree on</span><span class="t" data-l="1" lang="zh-TW">兩邊都同意的橋</span></dt><dd>1 / 2</dd></div><div class="total"><dt><span class="t" data-l="0" lang="en-GB">Left behind</span><span class="t" data-l="1" lang="zh-TW">被遺漏</span></dt><dd>0</dd></div></dl><p class="said-now"><span class="t" data-l="0" lang="en-GB">Counted when this page was made.</span><span class="t" data-l="1" lang="zh-TW">製作本頁時的計數。</span></p><p id="counted-now" hidden><span class="t" data-l="0" lang="en-GB">Counted again in your browser just now: the same.</span><span class="t" data-l="1" lang="zh-TW">剛才在你的瀏覽器裡重新數過：結果相同。</span></p><p class="off bad" hidden><span class="t" data-l="0" lang="en-GB">Counted again in your browser just now: not the same. Open:</span><span class="t" data-l="1" lang="zh-TW">剛才在你的瀏覽器裡重新數過：結果不同。有問題的是：</span> <span></span></p></div><div class="notes"><p><span class="t" data-l="0" lang="en-GB">The receipt counts who has a place and who has a reply. It does not show that a reply is right or that anybody agrees with it. Nor can it show whether somebody is missing from the list.</span><span class="t" data-l="1" lang="zh-TW">收據只數誰有位置、誰有回覆。它不能說明回覆是否正確、是否有人同意，也看不出名單有沒有漏掉誰。</span></p><h3><span class="t" data-l="0" lang="en-GB">How it was made</span><span class="t" data-l="1" lang="zh-TW">製作方式</span></h3><p><span class="t" data-l="0" lang="en-GB">Invented for this example. On your own page, say here who sorted the questions, who wrote the replies, who read them and which tools helped.</span><span class="t" data-l="1" lang="zh-TW">這裡的內容是為示範而寫。在你自己的頁面上，請在這裡說明誰整理提問、誰寫回覆、誰讀過，以及用了哪些工具。</span></p><h3><span class="t" data-l="0" lang="en-GB">Changes since</span><span class="t" data-l="1" lang="zh-TW">後來的更動</span></h3><ul><li><span class="t" data-l="0" lang="en-GB">22 March 2027</span><span class="t" data-l="1" lang="zh-TW">2027年3月22日</span>: <span class="t" data-l="0" lang="en-GB">The time at the east gate was wrong. It is ten past one, not ten to one.</span><span class="t" data-l="1" lang="zh-TW">東側門的時間寫錯了，是一點十分，不是十二點五十分。</span></li></ul><h3><span class="t" data-l="0" lang="en-GB">Corrections and withdrawals</span><span class="t" data-l="1" lang="zh-TW">更正與撤下</span></h3><p><a href="mailto:hearing@example.org">hearing@example.org</a></p><p><span class="t" data-l="0" lang="en-GB">The words of each question belong to the person who asked it.</span><span class="t" data-l="1" lang="zh-TW">每則提問的文字屬於提問的人。</span></p></div></div></div></section>
+<p class="close wrap"><span class="t" data-l="0" lang="en-GB">The last bus has gone. The conversation goes on.</span><span class="t" data-l="1" lang="zh-TW">末班車開走了，談話還沒有結束。</span></p>
+</main>
+<footer class="foot"><div class="wrap"><a href="https://github.com/audreyt/uncommon-ground"><span class="t" data-l="0" lang="en-GB">Made with Uncommon Ground, a method that belongs to everyone. Close a loop of your own.</span><span class="t" data-l="1" lang="zh-TW">以「罕見共識」方法製作，這套方法屬於每一個人。也來完成一個你自己的閉環。</span></a></div></footer>
+<script type="module">const core = (() => {function word_to_u32(w) {
+  let x = 0;
+  for (let i = 0; w.$ === "WCon"; i++) {
+    x |= Number(w.head) << i;
+    w = w.tail;
+  }
+  return x >>> 0;
+}
+
+function u32_to_word(x) {
+  let w = {$: "WNil"};
+  for (let i = 31; i >= 0; i--) {
+    w = {$: "WCon", head: ((x >>> i) & 1) === 1, tail: w};
+  }
+  return w;
+}
+
+function cmp_new(a, b) {
+  return {$: a < b ? "LT" : a === b ? "EQ" : "GT"};
+}
+
+function tup_new(a, b) {
+  return {$: "Tuple", fst: a, snd: b};
+}
+
+function nat_divmod(a, b) {
+  return tup_new(b && Math.trunc(a / b), b ? a % b : a);
+}
+
+function nat_chk(n) {
+  if (n > 281474976710655) {
+    throw "bend: a Nat past the largest immediate 2^48-1";
+  }
+  return n;
+}
+
+function nat_in(n) {
+  if (!Number.isInteger(n) || n < 0 || n > 2 ** 53) {
+    throw "bend: expected a Nat host number: an integer from 0 to 2^53";
+  }
+  return n;
+}
+
+function f32_show(x) {
+  let s = "nan";
+  for (let p = 1; x === x && p <= 9 && f32_round(s) !== x; p += 1) {
+    s = String(Number(x.toExponential(p - 1)));
+  }
+  return (Object.is(x, -0) ? "-0" : s).replace("Infinity", "inf");
+}
+
+function f32_bits(x) {
+  return new Uint32Array(new Float32Array([x]).buffer)[0];
+}
+
+function f32_from_bits(u) {
+  return new Float32Array(new Uint32Array([u]).buffer)[0];
+}
+
+function f32_read(s) {
+  const re = /^[\t\n\v\f\r ]*[+-]?((\d+(?:\.\d*)?|\.\d+)(e[+-]?\d+)?|inf(inity)?|nan)$/i;
+  return re.test(s) ? {$: "Some", value: f32_round(
+    s.replace(/inf\w*/i, "Infinity"))} : {$: "None"};
+}
+
+const f32_round = function f32_round(s) {
+  const d = Number(s);
+  const a = Math.abs(d);
+  const f = Math.fround(a);
+  const g = 2 * a - Math.min(f, 2 ** 128);
+  if (g === f || Math.fround(g) !== g || g === Infinity) {
+    return Math.sign(d) * f;
+  }
+  let k = 0;
+  while (a * 2 ** k % 1 !== 0) {
+    k += 1;
+  }
+  const [, i, r, e] = /(\d*)\.?(\d*)(?:e([+-]?\d+))?$/i.exec(s);
+  const n = Number(e ?? 0) - r.length;
+  const x = BigInt(i + r) * 2n ** BigInt(k) * 10n ** BigInt(Math.max(n, 0));
+  const y = BigInt(a * 2 ** k) * 10n ** BigInt(Math.max(-n, 0));
+  return Math.sign(d) * (x === y || x > y !== g > f ? f : g);
+};
+
+const char_new = function char_new(c) {
+  return c < 55296 ? String.fromCharCode(c) : c >= 57344 && c <= 1114111 ? String.fromCodePoint(c) : String.fromCharCode(56320, c >>> 22, c >>> 11 & 2047, c & 2047);
+};
+
+function char_len(s, at = 0) {
+  const c = s.codePointAt(at);
+  return c === 0xDC00 ? 4 : c > 0xFFFF ? 2 : 1;
+}
+
+function char_code(s) {
+  return s.length < 4 ? s.codePointAt(0)
+    : (s.charCodeAt(1) << 22 | s.charCodeAt(2) << 11 | s.charCodeAt(3)) >>> 0;
+}
+
+function string_contains(s, p) {
+  // A match starts at a Char, not inside a packed U32 code.
+  for (let at = 0; at <= s.length; at += char_len(s, at)) {
+    if (s.startsWith(p, at)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+function str_out(s) {
+  return s.replace(/\uDC00[^]{3}/gu, "\uFFFD");
+}
+
+function str_in(s) {
+  return s.replace(/\p{Cs}/gu, "\uFFFD");
+}
+
+// Array
+// =====
+
+function array_new(d, v, lgs) {
+  if (d > 31 - lgs) {
+    throw "bend: an array past the deepest block class 31 (depth + log2 words per cell)";
+  }
+  return Array(2 ** d).fill(v);
+}
+
+function array_node(a, b) {
+  if (a.length !== b.length) {
+    throw "bend: runtime fail-stop";
+  }
+  return a.concat(b);
+}
+
+function array_swap(a, i, v) {
+  const old = a[i &= a.length - 1];
+  a[i] = v;
+  return tup_new(a, old);
+}
+
+// Run
+// ===
+
+function run_tail(f, x) {
+  return {$: "$JMP", f: f.j?.f === f ? f.j : f, x};
+}
+
+function run_clo(j) {
+  const f = (x) => run_loop(j(x));
+  f.j = j;
+  j.f = f;
+  return f;
+}
+
+function run_loop(r) {
+  while (r !== null && typeof r === "object" && r.$ === "$JMP") {
+    r = r.f(r.x);
+  }
+  return r;
+}
+
+function run_lib(f, n) {
+  return (...a) => a.length < n ? run_lib((...b) => f(...a, ...b), n - a.length)
+    : run_loop(f(...a));
+}
+
+// Effect
+// ======
+
+const $0eff = Object.create(null);
+const io_file_append = new Set();
+
+function io_eff(k, run) {
+  if (arguments.length > 2) {
+    throw new Error("bend: " + k + " takes no need: an effect that waits parks itself");
+  }
+  if (k in $0eff) {
+    throw new Error("bend: two effects register " + k);
+  }
+  $0eff[k] = run;
+}
+// Program
+// =======
+
+function $has(_ids_0, _id_0) {
+  if (_ids_0.$ === "Nil") {
+    return false;
+  } else {
+    const _it_0 = _ids_0["head"];
+    const _more_0 = _ids_0["tail"];
+    const _x_0 = (_it_0 === _id_0);
+    const _x_1 = $$has(_more_0, _id_0);
+    return (_x_0 || _x_1);
+  }
+}
+
+function $unless(_settled_0, _id_0, _more_0) {
+  if (_settled_0) {
+    return _more_0;
+  } else {
+    return {$: "Con", "head": _id_0, "tail": _more_0};
+  }
+}
+
+function $missing(_ids_0, _among_0) {
+  if (_ids_0.$ === "Nil") {
+    return {$: "Nil"};
+  } else {
+    const _id_0 = _ids_0["head"];
+    const _more_0 = _ids_0["tail"];
+    return $unless($$has(_among_0, _id_0), _id_0, $$missing(_more_0, _among_0));
+  }
+}
+
+function $twice(_ids_0) {
+  if (_ids_0.$ === "Nil") {
+    return {$: "Nil"};
+  } else {
+    const _id_0 = _ids_0["head"];
+    const _more_0 = _ids_0["tail"];
+    return $unless($$Bool_not($$has(_more_0, _id_0)), _id_0, $$twice(_more_0));
+  }
+}
+
+function $none(_ids_0) {
+  return $List_is_empty(_ids_0);
+}
+
+function $answered(_replies_0) {
+  if (_replies_0.$ === "Nil") {
+    return {$: "Nil"};
+  } else {
+    const _t_0 = _replies_0["head"];
+    const _to_0 = _t_0["to"];
+    const _words_0 = _t_0["words"];
+    const _more_0 = _replies_0["tail"];
+    return $unless($$String_is_empty(_words_0), _to_0, $$answered(_more_0));
+  }
+}
+
+function $addressed(_replies_0) {
+  if (_replies_0.$ === "Nil") {
+    return {$: "Nil"};
+  } else {
+    const _t_0 = _replies_0["head"];
+    const _to_0 = _t_0["to"];
+    const _more_0 = _replies_0["tail"];
+    return {$: "Con", "head": _to_0, "tail": $$addressed(_more_0)};
+  }
+}
+
+function $left_behind(_asked_0, _replies_0) {
+  return $missing(_asked_0, $$answered(_replies_0));
+}
+
+function $closed(_asked_0, _placed_0, _replies_0) {
+  return $Bool_and($$none($$left_behind(_asked_0, _replies_0)), $$Bool_and($$none($$missing(_asked_0, _placed_0)), $$Bool_and($$none($$missing(_placed_0, _asked_0)), $$Bool_and($$none($$missing($$addressed(_replies_0), _asked_0)), $$Bool_and($$none($$twice(_asked_0)), $$Bool_and($$none($$twice(_placed_0)), $$none($$twice($$addressed(_replies_0)))))))));
+}
+
+function $role(_id_0, _leads_0, _shores_0, _alone_0) {
+  return $Bool_pick($$has(_leads_0, _id_0), {$: "Crystalliser"}, $$Bool_pick($$has(_shores_0, _id_0), {$: "Bridge"}, $$Bool_pick($$has(_alone_0, _id_0), {$: "Keeper"}, {$: "Chorus"})));
+}
+
+function $shared(_ids_0, _others_0) {
+  if (_ids_0.$ === "Nil") {
+    return {$: "Nil"};
+  } else {
+    const _id_0 = _ids_0["head"];
+    const _more_0 = _ids_0["tail"];
+    return $unless($$Bool_not($$has(_others_0, _id_0)), _id_0, $$shared(_more_0, _others_0));
+  }
+}
+
+function $two_shores(_here_0, _there_0) {
+  return $Bool_and($$Bool_not($$none(_here_0)), $$Bool_and($$Bool_not($$none(_there_0)), $$none($$shared(_here_0, _there_0))));
+}
+
+function $heard(_c_0) {
+  const _all_0 = _c_0["all"];
+  return $Nat_is_le(5, _all_0);
+}
+
+function $agrees(_c_0) {
+  const _yes_0 = _c_0["yes"];
+  const _all_0 = _c_0["all"];
+  return $Bool_and($$Nat_is_le(5, _all_0), $$Nat_is_le(nat_chk(_all_0 * 3), nat_chk(_yes_0 * 5)));
+}
+
+function $refuses(_c_0) {
+  return $Bool_and($$heard(_c_0), $$Bool_not($$agrees(_c_0)));
+}
+
+function $standing(_here_0, _there_0, _says_0, _put_0, _one_0, _other_0) {
+  const _x_0 = $$refuses(_one_0);
+  const _x_1 = $$refuses(_other_0);
+  return $Bool_pick($$two_shores(_here_0, _there_0), $$Bool_pick($$Bool_and((_says_0 === _put_0), $$Bool_not($$String_is_empty(_put_0))), $$Bool_pick($$Bool_and($$agrees(_one_0), $$agrees(_other_0)), {$: "Uncommon"}, $$Bool_pick((_x_0 || _x_1), {$: "Fell"}, {$: "Offered"})), {$: "Offered"}), {$: "OneShore"});
+}
+
+function $Bool_not(_b_0) {
+  if (!_b_0) {
+    return true;
+  } else {
+    return false;
+  }
+}
+
+function $List_is_empty(_xs_0) {
+  if (_xs_0.$ === "Nil") {
+    return true;
+  } else {
+    return false;
+  }
+}
+
+function $String_is_empty(_s_0) {
+  if (_s_0 === "") {
+    return true;
+  } else {
+    return false;
+  }
+}
+
+function $Bool_and(_a_0, _b_0) {
+  if (!_a_0) {
+    return false;
+  } else {
+    return _b_0;
+  }
+}
+
+function $Bool_pick(_c_0, _a_0, _b_0) {
+  if (!_c_0) {
+    return _b_0;
+  } else {
+    return _a_0;
+  }
+}
+
+function $Nat_is_le(_a_0, _b_0) {
+  return $Cmp_is_le(cmp_new(_a_0, _b_0));
+}
+
+function $Cmp_is_le(_c_0) {
+  if (_c_0.$ === "GT") {
+    return false;
+  } else {
+    return true;
+  }
+}
+
+const $$has = $has;
+const $$missing = $missing;
+const $$Bool_not = $Bool_not;
+const $$twice = $twice;
+const $$String_is_empty = $String_is_empty;
+const $$answered = $answered;
+const $$addressed = $addressed;
+const $$left_behind = $left_behind;
+const $$none = $none;
+const $$Bool_and = $Bool_and;
+const $$Bool_pick = $Bool_pick;
+const $$shared = $shared;
+const $$Nat_is_le = $Nat_is_le;
+const $$heard = $heard;
+const $$agrees = $agrees;
+const $$two_shores = $two_shores;
+const $$refuses = $refuses;return {
+  "has": run_lib((a0,a1) => run_loop($has(a0,str_in(a1))), 2),
+  "unless": run_lib((a0,a1,a2) => run_loop($unless(a0,str_in(a1),a2)), 3),
+  "missing": run_lib((a0,a1) => run_loop($missing(a0,a1)), 2),
+  "twice": run_lib((a0) => run_loop($twice(a0)), 1),
+  "none": run_lib((a0) => run_loop($none(a0)), 1),
+  "answered": run_lib((a0) => run_loop($answered(a0)), 1),
+  "addressed": run_lib((a0) => run_loop($addressed(a0)), 1),
+  "left_behind": run_lib((a0,a1) => run_loop($left_behind(a0,a1)), 2),
+  "closed": run_lib((a0,a1,a2) => run_loop($closed(a0,a1,a2)), 3),
+  "role": run_lib((a0,a1,a2,a3) => run_loop($role(str_in(a0),a1,a2,a3)), 4),
+  "shared": run_lib((a0,a1) => run_loop($shared(a0,a1)), 2),
+  "two_shores": run_lib((a0,a1) => run_loop($two_shores(a0,a1)), 2),
+  "heard": run_lib((a0) => run_loop($heard(a0)), 1),
+  "agrees": run_lib((a0) => run_loop($agrees(a0)), 1),
+  "refuses": run_lib((a0) => run_loop($refuses(a0)), 1),
+  "standing": run_lib((a0,a1,a2,a3,a4,a5) => run_loop($standing(a0,a1,str_in(a2),str_in(a3),a4,a5)), 6),
+};
+})();
+const { reckon, open } = (() => {// What the program and the page both count with. The rules are in receipt.bend, the promises in LAWS.bend.
+// build.sh makes gen/kernel.mjs from them. page.mjs puts this file and the kernel into every page.
+
+
+const list = (xs) => xs.reduceRight((tail, head) => ({ $: "Con", head, tail }), { $: "Nil" });
+const array = (l) => { const xs = []; for (; l.$ === "Con"; l = l.tail) xs.push(l.head); return [...new Set(xs)]; };
+
+/** `asked` are the ids of all questions, `placed` the ids as they stand in the talk, `replies` are { to, words }. */
+function reckon({ asked, placed, replies }) {
+  const a = list(asked), p = list(placed), r = list(replies.map(({ to, words }) => ({ $: "Reply", to, words: words.trim() }))), to = core.addressed(r);
+  return {
+    closed: core.closed(a, p, r),
+    left: array(core.left_behind(a, r)), unplaced: array(core.missing(a, p)),
+    strangers: array(core.missing(p, a)), astray: array(core.missing(to, a)),
+    sameName: array(core.twice(a)), twicePlaced: array(core.twice(p)), twiceReplied: array(core.twice(to)),
+  };
+}
+
+/** All that is open, in one line, so that two counts can be compared. */
+const open = (r) => [r.left, r.unplaced, r.strangers, r.sameName, r.twicePlaced, r.twiceReplied].map((ids) => ids.join(" ")).join("/");
+
+/** Crystalliser, Bridge, Keeper or Chorus. */
+const role = (id, { leads, shores, alone }) => core.role(id, list(leads), list(shores), list(alone)).$;
+
+const count = (c) => ({ $: "Count", yes: c?.yes ?? 0, all: c?.all ?? 0 });
+/** OneShore, Offered, Fell or Uncommon. `says` stands on the page, `put` is what people were asked. */
+const standing = ({ a, b, says, put = "", one, other }) => core.standing(list(a), list(b), says, put, count(one), count(other)).$;
+
+return { reckon, open }; })();
+// Runs in the page. Without it the page can still be read: it only finds, counts again and remembers the language.
+const all = (what, within = document) => [...within.querySelectorAll(what)], root = document.documentElement;
+
+const choices = all('input[name="lang"]'), KEY = "uncommon-ground-language";
+const speak = () => { const now = choices.find((c) => c.checked); root.lang = now.value; document.title = now.dataset.title; };
+let saved = null; try { saved = localStorage.getItem(KEY); } catch { /* a page may be opened where nothing can be kept */ }
+const same = (a, b) => a.split("-")[0] === b.split("-")[0];
+const first = choices.find((c) => c.value === saved) ?? navigator.languages.map((l) => choices.find((c) => same(c.value, l))).find(Boolean);
+if (first) { first.checked = true; speak(); }
+choices.forEach((c) => c.addEventListener("change", () => { speak(); try { localStorage.setItem(KEY, c.value); } catch { /* as above */ } }));
+
+function show() {
+  const voice = document.getElementById(decodeURIComponent(location.hash.slice(1)).replace(/^p=/, ""));
+  if (!voice?.matches(".voice")) return;
+  voice.open = true; voice.scrollIntoView(); voice.querySelector("summary").focus({ preventScroll: true });
+}
+addEventListener("hashchange", show); show();
+addEventListener("click", (e) => { const to = e.target.closest?.('a[href^="#"]'); if (to && to.hash === location.hash) show(); });
+
+const plain = (s) => s.normalize("NFKC").toLowerCase().replace(/\s+/g, " "), find = document.getElementById("find"), hits = document.getElementById("hits");
+const index = all(".voice").map((v) => ({ v, words: plain(all("summary .own, summary .who, .gloss", v).map((x) => x.textContent).join(" ")) }));
+find.closest("form").hidden = false;
+find.addEventListener("input", () => {
+  const terms = plain(find.value).trim().split(" ").filter(Boolean), found = terms.length ? index.filter(({ words }) => terms.every((t) => words.includes(t))) : [];
+  hits.replaceChildren(...found.slice(0, 8).map(({ v }) => { const li = document.createElement("li"), a = document.createElement("a"); a.href = `#${v.id}`; a.append(...all("summary .own, summary .who", v).map((x) => x.cloneNode(true))); li.append(a); return li; }));
+  document.getElementById("none").hidden = !terms.length || found.length > 0;
+});
+find.closest("form").addEventListener("submit", (e) => { e.preventDefault(); hits.querySelector("a")?.click(); });
+
+const slip = document.getElementById("slip");
+const now = reckon({ asked: slip.dataset.asked.split(" ").filter(Boolean), placed: all(".group .voice").map((v) => v.id), replies: all(".voice .reply [data-to]").map((r) => ({ to: r.dataset.to, words: r.textContent })) });
+const agrees = open(now) === slip.dataset.open;
+const who = [...new Set([now.left, now.unplaced, now.strangers, now.sameName, now.twicePlaced, now.twiceReplied].flat())].map((id) => document.querySelector(`#${CSS.escape(id)} .code`)?.textContent ?? id).join(", ");
+document.getElementById("counted-now").hidden = !agrees;
+all(".off").forEach((p) => { p.hidden = agrees; p.querySelector("span:empty").textContent = who; });
+
+all("button[data-print]").forEach((b) => {
+  b.hidden = false;
+  b.addEventListener("click", () => { const v = b.closest(".voice"); document.body.classList.add("one"); v.classList.add("this"); print(); document.body.classList.remove("one"); v.classList.remove("this"); });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "takes": [
+    {
+      "beat_id": "b1",
+      "take": "Whoever works for this town at one in the morning should not pay two hours of wages to get home.",
+      "take_zh": "凌晨一點還在為小鎮工作的人，不該花掉兩小時的工資才回得了家。",
+      "citations": [
+        {
+          "label": "Council minutes, 3 February 2027",
+          "url": "https://example.org/port-ellery/minutes/2027-02-03",
+          "quote": "People who keep the town running at night must be able to get home.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "beat_id": "b2",
+      "take": "A late bus may pass, but it may not wake the street.",
+      "take_zh": "夜間公車可以經過，但不可以吵醒整條街。",
+      "citations": [
+        {
+          "label": "Council minutes, 17 February 2027",
+          "url": "https://example.org/port-ellery/minutes/2027-02-17",
+          "quote": "We will not put a diesel engine under anybody’s window.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "beat_id": "b3",
+      "take": "A night bus is only as safe as its driver is rested.",
+      "take_zh": "司機睡得夠，夜間公車才安全。",
+      "citations": []
+    },
+    {
+      "beat_id": "b4",
+      "take": "Let us try it for three months, count what happens and then decide.",
+      "take_zh": "先試三個月，數一數發生了什麼，再做決定。",
+      "citations": [
+        {
+          "label": "Council minutes, 3 March 2027",
+          "url": "https://example.org/port-ellery/minutes/2027-03-03",
+          "quote": "A trial with a date on which we decide.",
+          "lang": "en"
+        }
+      ]
+    }
+  ]
+}

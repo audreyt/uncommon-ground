@@ -1,0 +1,140 @@
+{
+  "arc_throughline": "Someone has to get home, someone has to sleep, someone has to drive: try it, count, then decide.",
+  "beats": [
+    {
+      "beat_id": "b1",
+      "order": 1,
+      "cluster_id": "c1",
+      "phase": "What people need",
+      "title": "Getting home",
+      "title_zh": "回家",
+      "ache": "People who keep the town running at night cannot get home from it.",
+      "ache_zh": "撐起小鎮夜晚的人，下了班卻回不了家。",
+      "the_turn": "A night bus is part of the hospital, the bakery and the port.",
+      "the_turn_zh": "夜間公車是醫院、麵包店和港口的一部分。",
+      "member_qids": [
+        "q001",
+        "q002",
+        "q004",
+        "q006",
+        "q011"
+      ],
+      "voices_to_name": [
+        "q002",
+        "q006"
+      ],
+      "bridge_to_next": "But the road they ride home on passes somebody’s bedroom.",
+      "bridge_to_next_zh": "只是，他們回家的路會經過別人的臥室。"
+    },
+    {
+      "beat_id": "b2",
+      "order": 2,
+      "cluster_id": "c2",
+      "phase": "What people need",
+      "title": "A quiet street",
+      "title_zh": "安靜的街",
+      "ache": "People on the main road want to sleep, and they have heard promises before.",
+      "ache_zh": "住在幹道旁的人想好好睡覺，而且他們聽過太多承諾。",
+      "the_turn": "Quiet can be measured, so we will measure it.",
+      "the_turn_zh": "安不安靜可以量，所以我們會量。",
+      "member_qids": [
+        "q003",
+        "q005"
+      ],
+      "voices_to_name": [
+        "q003"
+      ],
+      "bridge_to_next": "A quiet bus still needs somebody to drive it.",
+      "bridge_to_next_zh": "車再安靜，也要有人來開。"
+    },
+    {
+      "beat_id": "b3",
+      "order": 3,
+      "cluster_id": "c3",
+      "phase": "What it takes",
+      "title": "Who carries it",
+      "title_zh": "誰來承擔",
+      "ache": "Somebody pays for every late bus, in money or in sleep.",
+      "ache_zh": "每一班晚開的車都有人付出代價，不是錢，就是睡眠。",
+      "the_turn": "So the price and the hours are on the table before anybody votes.",
+      "the_turn_zh": "所以表決之前，價錢和工時都要攤開來看。",
+      "member_qids": [
+        "q007",
+        "q008"
+      ],
+      "voices_to_name": [
+        "q008",
+        "q007"
+      ],
+      "bridge_to_next": "That is much to ask for good, and less to ask for three months.",
+      "bridge_to_next_zh": "要人永遠接受太多，先試三個月就容易一些。"
+    },
+    {
+      "beat_id": "b4",
+      "order": 4,
+      "cluster_id": "c4",
+      "phase": "What it takes",
+      "title": "Try it, then decide",
+      "title_zh": "先試，再決定",
+      "ache": "Nobody wants to be stuck with a mistake.",
+      "ache_zh": "沒有人想被一個錯誤綁住。",
+      "the_turn": "The day of the decision is set before the first bus leaves.",
+      "the_turn_zh": "第一班車開出之前，就定好做決定的日子。",
+      "member_qids": [
+        "q009",
+        "q010",
+        "q012"
+      ],
+      "voices_to_name": [
+        "q010",
+        "q009"
+      ],
+      "bridge_to_next": "",
+      "bridge_to_next_zh": ""
+    }
+  ],
+  "bridges": [
+    {
+      "tension": "Later buses, or quiet nights",
+      "tension_zh": "公車開晚一點，還是夜裡安靜一點",
+      "resolved_in": "b2",
+      "a": [
+        "q001",
+        "q004"
+      ],
+      "b": [
+        "q003",
+        "q005"
+      ],
+      "says": "Let electric buses run until two on the main road, and keep the side streets free of them.",
+      "says_zh": "電動公車可以在幹道上開到凌晨兩點，但不進巷弄。",
+      "vote": {
+        "asked": "Let electric buses run until two on the main road, and keep the side streets free of them.",
+        "on": "2027-03-18",
+        "a": {
+          "yes": 7,
+          "all": 9
+        },
+        "b": {
+          "yes": 5,
+          "all": 6
+        }
+      }
+    },
+    {
+      "tension": "More buses at night, or fewer tired drivers",
+      "tension_zh": "夜裡多幾班車，還是少幾個疲倦的司機",
+      "resolved_in": "b3",
+      "a": [
+        "q002"
+      ],
+      "b": [
+        "q007"
+      ],
+      "says": "No driver works more than two nights in a row, and nights are paid better.",
+      "says_zh": "司機不連續上超過兩個夜班，夜班的薪資也要更高。",
+      "note": "The drivers have not been asked yet.",
+      "note_zh": "還沒有問過司機。"
+    }
+  ]
+}

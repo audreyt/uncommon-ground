@@ -1,47 +1,44 @@
-# Brief — Stage 6: the full loopback (leave no one behind)
+# Step 6: a reply for everybody
 
-Write a personalised reply to **every questioner in the pool** showing **exactly how their question moved
-the needle**. Each reply is posted publicly under that person's question on Slido, and is reachable
-in the artifact via their deep-link. This is the literal realisation of *"yes, I am in it, and
-Audrey is speaking directly to me."* N/N (pool size from `questions.json`), zero orphans.
+Write one reply to each question in `questions.json` whose status is not `Withdrawn` or `Held`. Whoever asked should think: they read what I wrote.
 
-## Voice note — "you" is welcome here
+Run `node ug.mjs roles DIR` first. It says what each question did in the talk, and that is not yours to choose:
 
-The canon's "avoid the oracular *you*" applies to Audrey addressing a general audience. A loopback
-is a **direct, personal reply to one human**, so warm second person ("your question…", "you asked…")
-is exactly right. Keep the rest of the canon: comma not em-dash, conviction, plain words, one image.
+- **Crystalliser**: a part of the talk was built on this question.
+- **Bridge**: it stands on one side of a disagreement.
+- **Keeper**: nobody else asked this. Say so, and do not treat it as a leftover.
+- **Chorus**: one of several who asked for the same thing. The number is given. That many asked is why it became a part of the talk.
 
-## Honesty: classify the needle-moving role (do NOT flatter the whole pool alike)
+The page prints the role beside the reply. The reply does not have to name it, but it must not claim another. If a role seems wrong, the arc is wrong: change it there.
 
-kami's guard holds: if every reply gushes identically, we failed. Each question genuinely played
-ONE of these roles — name the true one:
+## Each reply, 40 to 110 words
 
-- **Crystalliser** — the take for a beat was forged from this question. "Your question is the one
-  the beat is built on."
-- **Chorus** — one of many who asked a version of this, which is *what made the theme load-bearing*.
-  "You were one of N who asked this, and that weight is why it became a beat, not a footnote."
-- **Bridge** — connected two concerns the arc had to reconcile (an uncommon-ground pair).
-- **Keeper** — a lone or outlier voice that kept the arc honest, flagged a gap, or named something
-  no one else did. Honour it as singular, not as filler.
+1. **Begin with their words.** Quote or retell what they really asked. If they gave two choices, answer both.
+2. **Answer.** Say yes, no, or that you do not know. If most of what they want will not happen, say that and why.
+3. **Say what their question changed**, if it changed something. If it did not, leave it out.
+4. **End when you are done.** No thanks for the good question.
 
-## Each reply (≈50-110 words, English)
+Speak to one person: "you" is right here. Use the name only if `meta.json` says `"names": true`. Do not write that the reply was sent, that many agree or that something will happen unless you know it.
 
-1. **Open by name**, quoting or paraphrasing *their actual words* (never hallucinate what they
-   asked). For a non-English question, reference its real content faithfully.
-2. **How it moved the needle** — name the beat it landed in and its role (above), concretely.
-3. **The take it informed** — give them the beat's punchy line, so they leave with the answer.
-4. **Warm close** — brief, grateful, forward-looking. No boilerplate sameness across replies.
+If every reply is equally delighted, you have failed. Read all openings in a row, then all endings. No two should be alike.
 
-## Method
+## Files
 
-- Fan out over the full pool (Workflow `pipeline`/`parallel`), each reply given: the person's question,
-  their beat, the beat's take + citation, and their role. A cheaper model is fine for drafting at
-  scale; the main thread spot-checks a sample and kami reviews a sample for voice + honesty.
-- Key each reply by `participant_id` (fallback `qid`); write `loopback/<qid>.md` with front-matter
-  (qid, name, code, beat, role) + the reply body. Also assemble `loopbacks.json` for the artifact.
+One file for each question, `DIR/loopback/<qid>.md`:
 
-## Coverage assertion (hard gate)
+```
+---
+qid: q006
+beat_id: b1
+role: Chorus
+gloss: Will somebody be at the stop if I am afraid to wait there alone?
+---
+Yes, Rosa. At the four busiest stops …
+```
 
-`verify.py` must confirm: one reply per qid (N/N); each reply is non-empty, names a real beat,
-references the person's real question, carries the beat's take, and has a role tag. Any orphan or
-boilerplate-clone is a failure, not a warning.
+`gloss` says in the first language of the page, in one faithful sentence, what somebody asked in another language. Leave it out for questions in the language of the page. To answer in the asker's own language as well, add the reply as `reply_es` or the like to `loopbacks.json` after `node ug.mjs gather DIR`, and let somebody read it who speaks that language.
+
+## Done when
+
+- `node ug.mjs check DIR` finds no missing reply, no doubled letter and no wrong role.
+- Somebody who has not written them has read every reply beside its question.

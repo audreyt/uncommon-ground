@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "source": "export.csv"
+  },
+  "questions": [
+    {
+      "qid": "q001",
+      "code": "EN-001",
+      "text": "Will buses run after midnight?",
+      "name": "Ada",
+      "participant_id": "p100",
+      "upvotes": 14,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:04",
+      "lang": "en",
+      "dup_group": ""
+    },
+    {
+      "qid": "q002",
+      "code": "EN-002",
+      "text": "My shift at the hospital ends at one. How do I get home?",
+      "name": "",
+      "participant_id": "p101",
+      "upvotes": 22,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:07",
+      "lang": "en",
+      "dup_group": ""
+    },
+    {
+      "qid": "q003",
+      "code": "EN-003",
+      "text": "Why should my street have an engine under the bedroom window at two in the morning?",
+      "name": "Tom",
+      "participant_id": "p102",
+      "upvotes": 11,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:10",
+      "lang": "en",
+      "dup_group": ""
+    },
+    {
+      "qid": "q004",
+      "code": "ZH-004",
+      "text": "夜班下班後，叫車一趟就花掉兩小時的工資。公車能不能開晚一點？",
+      "name": "",
+      "participant_id": "p103",
+      "upvotes": 9,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:13",
+      "lang": "zh",
+      "dup_group": ""
+    },
+    {
+      "qid": "q005",
+      "code": "EN-005",
+      "text": "Can we have quiet buses, or none at all after eleven?",
+      "name": "",
+      "participant_id": "p104",
+      "upvotes": 7,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:16",
+      "lang": "en",
+      "dup_group": ""
+    },
+    {
+      "qid": "q006",
+      "code": "ES-006",
+      "text": "¿Habrá alguien en la parada si tengo miedo de esperar sola?",
+      "name": "Rosa",
+      "participant_id": "p105",
+      "upvotes": 13,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:19",
+      "lang": "es",
+      "dup_group": ""
+    },
+    {
+      "qid": "q007",
+      "code": "EN-007",
+      "text": "Who drives them? My father has driven nights for thirty years and he is tired.",
+      "name": "",
+      "participant_id": "p106",
+      "upvotes": 10,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:22",
+      "lang": "en",
+      "dup_group": ""
+    },
+    {
+      "qid": "q008",
+      "code": "EN-008",
+      "text": "What will it cost, and what gets cut to pay for it?",
+      "name": "",
+      "participant_id": "p107",
+      "upvotes": 16,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:25",
+      "lang": "en",
+      "dup_group": ""
+    },
+    {
+      "qid": "q009",
+      "code": "JA-009",
+      "text": "遅いバスが走れば、若い人が町に残ると思いますか。",
+      "name": "",
+      "participant_id": "p108",
+      "upvotes": 4,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:28",
+      "lang": "ja",
+      "dup_group": ""
+    },
+    {
+      "qid": "q010",
+      "code": "EN-010",
+      "text": "Could we try it for three months before anybody decides for good?",
+      "name": "Jo",
+      "participant_id": "p109",
+      "upvotes": 12,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:31",
+      "lang": "en",
+      "dup_group": ""
+    },
+    {
+      "qid": "q011",
+      "code": "ZH-011",
+      "text": "輪椅上得了夜間的公車嗎？",
+      "name": "",
+      "participant_id": "p110",
+      "upvotes": 6,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:34",
+      "lang": "zh",
+      "dup_group": ""
+    },
+    {
+      "qid": "q012",
+      "code": "EN-012",
+      "text": "Where will the results appear, and who reads them?",
+      "name": "",
+      "participant_id": "p111",
+      "upvotes": 5,
+      "status": "Live",
+      "submitted_at": "2027-03-11 19:37",
+      "lang": "en",
+      "dup_group": ""
+    },
+    {
+      "qid": "q013",
+      "code": "EN-013",
+      "text": "Is it my neighbour who complained about the buses last year?",
+      "name": "Sam",
+      "participant_id": "p112",
+      "upvotes": 0,
+      "status": "Withdrawn",
+      "submitted_at": "2027-03-11 19:40",
+      "lang": "en",
+      "dup_group": ""
+    },
+    {
+      "qid": "q014",
+      "code": "EN-014",
+      "text": "CHEAP TICKETS, click here",
+      "name": "",
+      "participant_id": "p113",
+      "upvotes": 0,
+      "status": "Held",
+      "submitted_at": "2027-03-11 19:43",
+      "lang": "en",
+      "dup_group": ""
+    }
+  ]
+}

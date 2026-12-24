@@ -1,46 +1,31 @@
-# Brief — Stage 5: persona simulation (harden the arc + takes)
+# Step 5: try the answers on invented readers
 
-Before anything ships, simulate how the real questioners would *receive* the arc and takes. This
-catches relational wounds and dismissals that generic review misses. The guarantee we are testing:
-**every kind of person who asked feels met — not flattered, met.**
+Before anything is published, find out how the people who asked would take it. Not whether they are flattered: whether they feel that somebody read them.
 
-## Build 8-12 archetypes spanning the pool
+This is a rehearsal. It finds mistakes. It is no proof that anybody agrees, and nothing from it may appear on the page as agreement.
 
-Derive from `clusters.json` (themes, lang_mix, sentiment_mix). Each archetype is a real
-composite, grounded in specific qids. Typical set for this pool:
+## The readers
 
-- The **anxious professor** worried students will fake their way through (assessment/integrity).
-- The **pragmatic teacher** asking how to "ride the AI horse" without being replaced.
-- The **hopeful student** who wants permission to use AI well.
-- The **privacy/democracy researcher** (the privacy-vs-competitiveness, geopolitics voices).
-- The **Global-South / developing-country educator** (equity, access, "developing countries").
-- The **non-native speaker** asking in Japanese / Korean / Indonesian (does the arc reach them?).
-- The **philosophical sceptic** (Acemoglu knowledge-collapse, world order, justice).
-- The **quietly frightened one** (the personal question: does Audrey herself fear the future?).
-- The **Audrey-aware sophisticate** (references Plurality, Collective Intelligence, co-creation).
-- The **"just tell me which tool"** practitioner (which AI, how old to start).
+Eight to twelve, made from the clusters, their languages and their moods. Each is put together from real questions; note which. Always among them:
 
-## Method (loop)
+- somebody who is afraid, and somebody who is angry;
+- somebody on each side of every bridge;
+- somebody whose language is not that of the page;
+- somebody who knows the subject better than the speaker;
+- somebody whose question stands alone;
+- somebody who only wants a practical answer.
 
-1. **Simulator (`default`)** role-plays each archetype reading the arc + the take for their beat. Return,
-   per archetype: a first-person reaction (2-3 sentences), a verdict **POSITIVE / MIXED /
-   NEGATIVE**, and the **exact trigger line** that made them feel seen or unseen.
-2. **jdd-kami (`agent(model="jdd-kami")`)** — relational-honesty / care: is any group reduced to an
-   illustration, tokenised, or dismissed? Is the non-English speaker actually reached? Does the
-   geopolitics beat keep faith with someone living inside that tension?
-3. **Adversary (`advisor`)** — exposure on anything the simulation surfaces.
-4. **Judge (main thread)** — apply fixes to `arc.json` / `takes.json`; re-run.
+## A round
 
-## Stop conditions
+1. Each reader reads the talk and the answer to their part, and says in two or three sentences what they think. Then: met, half met or not met, and **the very line** that did it.
+2. Another reader asks whether any group is used as an example, spoken about or passed over.
+3. One person changes `arc.json` and `takes.json`, and the next round begins.
 
-- All archetypes land **POSITIVE** and the set **converges** (no fix re-opens another wound).
-- **False-convergence guard (kami): "if everyone says brilliant, we failed."** The target is
-  genuine reception where each archetype can still *disagree on substance* without feeling
-  graded, burdened, or erased. A simulation that flattens to uniform praise by hollowing the
-  takes has failed — re-introduce the friction honestly.
+Three rounds are usually enough. If a wound opens again each time, the arc is wrong and not the wording. Say so and stop patching.
 
-## Output
+## Done when
 
-- `sim/round-N.md` per round (reactions, verdicts, triggers, fixes).
-- A final `sim/summary.md`: the archetype roster, final verdicts, and the changes the simulation
-  forced into the arc and takes.
+- Nobody is "not met", and nobody was won over by taking the edge off an answer.
+- At least one reader still disagrees and feels met all the same. **If everybody says that it is brilliant, you have failed.**
+
+Write `sim/round-N.md` for each round and `sim/summary.md` with what the rehearsal changed.

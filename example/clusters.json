@@ -1,0 +1,54 @@
+{
+  "clusters": [
+    {
+      "id": "c1",
+      "title": "How to get home after a late shift",
+      "representative_qid": "q002",
+      "member_qids": [
+        "q001",
+        "q002",
+        "q004",
+        "q006",
+        "q011"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Noise at night",
+      "representative_qid": "q003",
+      "member_qids": [
+        "q003",
+        "q005"
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Who pays, who drives",
+      "representative_qid": "q008",
+      "member_qids": [
+        "q007",
+        "q008"
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "A trial and its results",
+      "representative_qid": "q010",
+      "member_qids": [
+        "q009",
+        "q010",
+        "q012"
+      ]
+    }
+  ],
+  "notable_singletons": [
+    {
+      "qid": "q011",
+      "why": "The only question about wheelchairs. It showed that a kerb is too high."
+    },
+    {
+      "qid": "q009",
+      "why": "The only question about young people leaving. There are no figures yet."
+    }
+  ]
+}
